@@ -39,10 +39,13 @@ jobs:
           # 用环境变量传参：把表达式直接插进命令行会被 shell 按空格拆词，
           # 导致 "knowledge graph,causal inference" 只剩 "knowledge"。
           # env 传递同时避免 workflow 命令注入。
-          ARGS=""
-          if [ -n "$TOPICS" ]; then ARGS="$ARGS --topics $TOPICS"; fi
-          if [ -n "$SOURCES" ]; then ARGS="$ARGS --sources $SOURCES"; fi
-          python scripts/harvest.py $ARGS
+          # ★ 用 bash 数组而非字符串拼接：字符串拼接会把 $TOPICS 里的空格拆成多个参数
+          #   （"knowledge graph" → --topics knowledge graph，脚本只吃到 "knowledge"，
+          #    拉回一堆无关新闻）。数组 + 引号彻底解决拆词，同时避免命令注入。
+          ARGS=()
+          if [ -n "$TOPICS" ]; then ARGS+=(--topics "$TOPICS"); fi
+          if [ -n "$SOURCES" ]; then ARGS+=(--sources "$SOURCES"); fi
+          python scripts/harvest.py "${ARGS[@]}"
 
       - name: Commit harvested data
         run: |
