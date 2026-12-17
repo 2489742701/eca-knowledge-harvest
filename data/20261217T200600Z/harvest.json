@@ -1,0 +1,385 @@
+{
+ "stamp": "20261217T200600Z",
+ "topics": [
+  "graph neural network",
+  "causal inference"
+ ],
+ "sources": [
+  "arxiv",
+  "openalex",
+  "crossref",
+  "europepmc",
+  "doaj",
+  "wikipedia",
+  "gnews"
+ ],
+ "results": [
+  {
+   "topic": "graph neural network",
+   "source": "arxiv",
+   "n": 3,
+   "items": [
+    {
+     "title": "Proficient Graph Neural Network Design by Accumulating Knowledge on Large Language Models",
+     "summary": "High-level automation is increasingly critical in AI, driven by rapid advances in large language models (LLMs) and AI agents. However, LLMs, despite their general reasoning power, struggle significantly in specialized, data-sensitive tasks such as designing Graph Neural Networks (GNNs). This difficulty arises from (1) the inherent knowledge gaps in modeling the intricate, varying relationships between graph properties and suitable architectures and (2) the external noise from misleading descriptive inputs, often resulting in generic or even misleading model suggestions. Achieving proficiency i",
+     "authors": [
+      "Jialiang Wang",
+      "Hanmo Liu",
+      "Shimin Di",
+      "Zhili Wang",
+      "Jiachuan Wang"
+     ],
+     "url": "http://arxiv.org/abs/2408.06717v3",
+     "published": "2024-08-13"
+    },
+    {
+     "title": "Graph neural network for colliding particles with an application to sea ice floe modeling",
+     "summary": "This paper introduces a novel approach to sea ice modeling using Graph Neural Networks (GNNs), utilizing the natural graph structure of sea ice, where nodes represent individual ice pieces, and edges model the physical interactions, including collisions. This concept is developed within a one-dimensional framework as a foundational step. Traditional numerical methods, while effective, are computationally intensive and less scalable. By utilizing GNNs, the proposed model, termed the Collision-captured Network (CN), integrates data assimilation (DA) techniques to effectively learn and predict se",
+     "authors": [
+      "Ruibiao Zhu"
+     ],
+     "url": "http://arxiv.org/abs/2602.16213v2",
+     "published": "2026-02-18"
+    },
+    {
+     "title": "Optimizing Age of Information in Vehicular Edge Computing with Federated Graph Neural Network Multi-Agent Reinforcement Learning",
+     "summary": "With the rapid development of intelligent vehicles and Intelligent Transport Systems (ITS), the sensors such as cameras and LiDAR installed on intelligent vehicles provides higher capacity of executing computation-intensive and delay-sensitive tasks, thereby raising deployment costs. To address this issue, Vehicular Edge Computing (VEC) has been proposed to process data through Road Side Units (RSUs) to support real-time applications. This paper focuses on the Age of Information (AoI) as a key metric for data freshness and explores task offloading issues for vehicles under RSU communication re",
+     "authors": [
+      "Wenhua Wang",
+      "Qiong Wu",
+      "Pingyi Fan",
+      "Nan Cheng",
+      "Wen Chen"
+     ],
+     "url": "http://arxiv.org/abs/2407.02342v1",
+     "published": "2024-07-01"
+    }
+   ]
+  },
+  {
+   "topic": "graph neural network",
+   "source": "openalex",
+   "n": 3,
+   "items": [
+    {
+     "title": "Graph neural networks",
+     "year": 2024,
+     "cited_by_count": 723,
+     "doi": "https://doi.org/10.1038/s43586-024-00294-7",
+     "url": "https://openalex.org/W4392553889",
+     "type": "review"
+    },
+    {
+     "title": "The Graph Neural Network Model",
+     "year": 2008,
+     "cited_by_count": 13141,
+     "doi": "https://doi.org/10.1109/tnn.2008.2005605",
+     "url": "https://openalex.org/W2116341502",
+     "type": "article"
+    },
+    {
+     "title": "Graph Neural Networks for Social Recommendation",
+     "year": 2019,
+     "cited_by_count": 2907,
+     "doi": "https://doi.org/10.1145/3308558.3313488",
+     "url": "https://openalex.org/W2914721378",
+     "type": "conference-paper"
+    }
+   ]
+  },
+  {
+   "topic": "graph neural network",
+   "source": "crossref",
+   "n": 3,
+   "items": [
+    {
+     "title": "Graph Neural Network",
+     "doi": "10.1002/9781394422791.ch6",
+     "year": 2026,
+     "journal": "Graph Neural Networks",
+     "type": "other",
+     "url": "https://doi.org/10.1002/9781394422791.ch6"
+    },
+    {
+     "title": "Figure 3: Graph neural network.",
+     "doi": "10.7717/peerj-cs.3366/fig-3",
+     "year": null,
+     "journal": null,
+     "type": "component",
+     "url": "https://doi.org/10.7717/peerj-cs.3366/fig-3"
+    },
+    {
+     "title": "NuGraph2: A Graph Neural Network for Neutrino Event Reconstruction",
+     "doi": "10.2172/2432449",
+     "year": 2024,
+     "journal": "NuGraph2: A Graph Neural Network for Neutrino Event Reconstruction",
+     "type": "proceedings-article",
+     "url": "https://doi.org/10.2172/2432449"
+    }
+   ]
+  },
+  {
+   "topic": "graph neural network",
+   "source": "europepmc",
+   "n": 3,
+   "items": [
+    {
+     "title": "Drawer Graph Neural Network for Multi-Instance Learning.",
+     "doi": "10.1109/tpami.2026.3742173",
+     "pmid": "42853723",
+     "source": "MED",
+     "year": "2027",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/42853723"
+    },
+    {
+     "title": "Directed homophily-aware graph neural network.",
+     "doi": "10.1016/j.neunet.2026.109807",
+     "pmid": "42966016",
+     "source": "MED",
+     "year": "2027",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/42966016"
+    },
+    {
+     "title": "HypBench: Hyperbolic Benchmark for Graph Neural Network Performance.",
+     "doi": "10.1109/tnnls.2026.3697597",
+     "pmid": "42247533",
+     "source": "MED",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/42247533"
+    }
+   ]
+  },
+  {
+   "topic": "graph neural network",
+   "source": "doaj",
+   "n": 3,
+   "items": [
+    {
+     "title": "A multi-branch network for cooperative spectrum sensing via attention-based and CNN feature fusion",
+     "doi": "10.1038/s41598-026-36031-1",
+     "journal": "Scientific Reports",
+     "year": "2026",
+     "url": "https://doi.org/10.1038/s41598-026-36031-1"
+    },
+    {
+     "title": "Dual-Channel Dynamic Gated Spatio-Temporal Graph for Traffic Flow Forecasting",
+     "doi": "10.1109/ACCESS.2025.3553535",
+     "journal": "IEEE Access",
+     "year": "2025",
+     "url": "https://ieeexplore.ieee.org/document/10937097/"
+    },
+    {
+     "title": "A Comprehensive Analysis of Multilayer Community Detection Algorithms for Application to EEG-Based Brain Networks",
+     "doi": "10.3389/fnsys.2021.624183",
+     "journal": "Frontiers in Systems Neuroscience",
+     "year": "2021",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnsys.2021.624183/full"
+    }
+   ]
+  },
+  {
+   "topic": "graph neural network",
+   "source": "wikipedia",
+   "n": 2,
+   "items": [
+    {
+     "title": "Graph neural network",
+     "snippet": "Graph neural networks (GNNs) are artificial neural networks designed for tasks whose inputs are graphs. Because graphs usually do not have a canonical"
+    },
+    {
+     "title": "Recursive neural network",
+     "snippet": "A recursive neural network is a kind of deep neural network created by applying the same set of weights recursively over a structured input, to produce"
+    }
+   ]
+  },
+  {
+   "topic": "graph neural network",
+   "source": "gnews",
+   "n": 3,
+   "items": [
+    {
+     "title": "A Multimodal Early-Fusion Graph Neural Network for Session-Based Recommendation - Springer Nature Link",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1c0dPaVAwOHV6bmlsa3doTXhWd29WeHdKaE92eUdaZTcyT0FQeUpZTWcwMm1Qa002UjV5TEJoTWlULUFpX1BQTG52NE5nMDl2UHptV3pLeHU0QTVqdXlOdmdIU1pqWlZDRnhJZFRZQQ?oc=5",
+     "date": "Wed, 16 Dec 2026",
+     "source": "Springer Nature Link"
+    },
+    {
+     "title": "AI-Driven Dynamic Graph Neural Network: Toward Personalized and Diverse User Experience in Short Video Systems - Nature",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1id0g3ZGt2bGd1bXE0WmQ2V0d3Unl0RkdNelExZVdIeWtSbDV5VmJfd3FPdjJPcUpHaUVrLTNQQTQ5WVM2LXZkQnJxdFBTa2RfSF9fUG5pWFRoM01qOE0w?oc=5",
+     "date": "Fri, 04 Dec 2026",
+     "source": "Nature"
+    },
+    {
+     "title": "Graph Neural Networks: When Relationships Are the Signal - Snowflake",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOFZNUlhrM1VFeFRjMWdGVzZRUmlGR0h4VUJydlZZQnloSXM1eElQcF9rY1FJYUxvNnRjTjVwVEpLamFBSEFLXzU2TWVSd3hIMUVXRkVvUmw1cGJ0OHB6VjRTWGhFTnFlUDdUX1dPWVVsVTMtLVdzZnpQOG1MVGU2UzFzUUE5Y3VLeW5EZEJvLVc1TjlkbVdLVF96WUxlMThja2xMNjh2b29MQQ?oc=5",
+     "date": "Tue, 07 Jul 2026",
+     "source": "Snowflake"
+    }
+   ]
+  },
+  {
+   "topic": "causal inference",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "causal inference",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "causal inference",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "causal inference",
+   "source": "europepmc",
+   "n": 3,
+   "items": [
+    {
+     "title": "Causal Inference for N-of-1 Trials.",
+     "doi": "10.1002/sim.70858",
+     "pmid": "43161049",
+     "source": "MED",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/43161049"
+    },
+    {
+     "title": "Causal inference methods for systematic reviews",
+     "doi": null,
+     "pmid": "PMC13670210",
+     "source": "PMC",
+     "year": null,
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/PMC/PMC13670210"
+    },
+    {
+     "title": "Conceptualizing Causal Inference for Personalized Psychology",
+     "doi": "10.31234/fq57y",
+     "pmid": "PPR1395499",
+     "source": "PPR",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/PPR/PPR1395499"
+    }
+   ]
+  },
+  {
+   "topic": "causal inference",
+   "source": "doaj",
+   "n": 3,
+   "items": [
+    {
+     "title": "Identification of confounders and estimating the causal effect of place of birth on age-specific childhood vaccination",
+     "doi": "10.1186/s12911-024-02827-2",
+     "journal": "BMC Medical Informatics and Decision Making",
+     "year": "2024",
+     "url": "https://doi.org/10.1186/s12911-024-02827-2"
+    },
+    {
+     "title": "Data resource profile: a nationally representative linked pregnancy cohort in Canada integrating clinical, social, and environmental data",
+     "doi": "10.23889/ijpds.v8i6.3358",
+     "journal": "International Journal of Population Data Science",
+     "year": "2026",
+     "url": "https://ijpds.org/article/view/3358"
+    },
+    {
+     "title": "Identifying research particiaption effects through qualitative methods: Feedback from Research Engagement Consultants involved in a pediatric mental health comparative effectiveness trial",
+     "doi": "10.1016/j.ssmqr.2021.100023",
+     "journal": "SSM: Qualitative Research in Health",
+     "year": "2021",
+     "url": "http://www.sciencedirect.com/science/article/pii/S2667321521000238"
+    }
+   ]
+  },
+  {
+   "topic": "causal inference",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "causal inference",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  }
+ ],
+ "errors": [],
+ "dedup": {
+  "removed_history": 16,
+  "removed_within_batch": 0,
+  "history_pool_size": 32,
+  "rule": "DOI优先/否则归一化标题; 不可判保留; 去掉的留审计不静默丢",
+  "samples": [
+   {
+    "title": "Knowledge graph",
+    "source": "wikipedia",
+    "why": "history",
+    "fp": "title:knowledgegraph"
+   },
+   {
+    "title": "Causal inference via algebraic geometry: feasibility tests for functional causal",
+    "source": "arxiv",
+    "why": "history",
+    "fp": "title:causalinferenceviaalgebraicgeometryfeasibilitytestsfor"
+   },
+   {
+    "title": "OpportunityFinder: A Framework for Automated Causal Inference",
+    "source": "arxiv",
+    "why": "history",
+    "fp": "title:opportunityfinderaframeworkforautomatedcausalinference"
+   },
+   {
+    "title": "Causal Inference with Unobserved Confounding: A Mixture Learning Perspective",
+    "source": "arxiv",
+    "why": "history",
+    "fp": "title:causalinferencewithunobservedconfoundingamixturelearni"
+   },
+   {
+    "title": "Statistics and Causal Inference",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.1080/01621459.1986.10478354"
+   },
+   {
+    "title": "A Survey on Causal Inference",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.1145/3444944"
+   },
+   {
+    "title": "An Introduction to Causal Inference",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.2202/1557-4679.1203"
+   },
+   {
+    "title": "Enhancing Causal Inference in Comparisons",
+    "source": "crossref",
+    "why": "history",
+    "fp": "doi:10.1057/9781137271327.0009"
+   },
+   {
+    "title": "Uncertainty and Complexity in Causal Inference",
+    "source": "crossref",
+    "why": "history",
+    "fp": "doi:10.7551/mitpress/14244.003.0013"
+   },
+   {
+    "title": "Qualitative Causal Inference",
+    "source": "crossref",
+    "why": "history",
+    "fp": "doi:10.1017/9781009769532.006"
+   }
+  ]
+ }
+}
