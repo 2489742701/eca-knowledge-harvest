@@ -11,6 +11,10 @@ on:
         description: "临时主题词（逗号分隔）；留空则用 config/topics.json"
         required: false
         default: ""
+      sources:
+        description: "临时源（arxiv,openalex,wikipedia,gnews 逗号分隔）；留空则用配置"
+        required: false
+        default: ""
 
 permissions:
   contents: write               # 仅用内置 GITHUB_TOKEN 把产出 commit 回来，不用任何个人 token
@@ -30,15 +34,15 @@ jobs:
       - name: Pull knowledge (public academic APIs only)
         env:
           TOPICS: ${{ github.event.inputs.topics }}
+          SOURCES: ${{ github.event.inputs.sources }}
         run: |
           # 用环境变量传参：把表达式直接插进命令行会被 shell 按空格拆词，
           # 导致 "knowledge graph,causal inference" 只剩 "knowledge"。
           # env 传递同时避免 workflow 命令注入。
-          if [ -n "$TOPICS" ]; then
-            python scripts/harvest.py --topics "$TOPICS"
-          else
-            python scripts/harvest.py
-          fi
+          ARGS=""
+          if [ -n "$TOPICS" ]; then ARGS="$ARGS --topics $TOPICS"; fi
+          if [ -n "$SOURCES" ]; then ARGS="$ARGS --sources $SOURCES"; fi
+          python scripts/harvest.py $ARGS
 
       - name: Commit harvested data
         run: |

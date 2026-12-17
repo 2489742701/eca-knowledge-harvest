@@ -1,56 +1,66 @@
 # ECA 知识采集站（eca-knowledge-harvest）
 
-一个**独立的公开仓库**，只做一件事：用 GitHub 的云端 runner 从公开学术 API
-拉取条目，写成 JSON 存进本仓库，供本地 `git pull` 下来用。
+**一个公开的共享资料库。** 用 GitHub 云端 runner 从公开来源拉取资料，存进本仓库；
+任何人 / 任何 Agent 都可以 `git clone` / `git pull` 取回，也可以下令让它拉新资料或在已存资料里搜索。
 
-## 它是什么 / 不是什么
+> 给 Agent 读的版本在 [`AGENT_GUIDE.md`](AGENT_GUIDE.md) —— 如果你是一个 Agent，直接看那份。
 
-- 是：采料工具（`scripts/harvest.py`）+ 定时/手动触发的 Action + 拉到的资料（`data/`）。
-- 不是：符号机器的代码仓库。这里**没有**任何主项目源码、`memories.json`、图谱、
-  符号层、token 或个人数据。
-- 拉到的东西是**公开学术条目的元数据与摘要**（标题/作者/年份/DOI/摘要片段），
-  不是论文全文，也不是经过判定的"知识"——进不进图谱由主项目那套人工闸决定。
+## 定位（是什么 / 不是什么）
 
-## 为什么放云上
+- **是**：采料工具（`scripts/`）+ 云端定时任务 + 拉到的公开资料（`data/`）。当公开资料库用。
+- **不是**：任何项目的代码仓库。这里**没有**源码、图谱、记忆库、token 或个人数据。
+- 拉到的是**公开条目的元数据/摘要**（标题/链接/摘要片段），不是全文、不是判定过的"知识"。
+  拿去做什么（进不进某张图）由使用方自己那套判据决定。
 
-GitHub Actions 的 runner 在海外，能访问部分本地网络够不着的站点
-（实测：Wikipedia API 本地 20s 超时，云端可用；arXiv / OpenAlex 两边都通）。
-定时跑、结果自动 commit 回仓库，本地一条 `git pull` 就拿到。
+## 为什么在云上
 
-## 源（公开 API，无需 key）
+实测：Wikipedia API / Google News / DuckDuckGo 在本地网络常超时，GitHub 的海外 runner 能够着。
+定时跑、结果自动 commit 回仓库，使用方一条 `git pull` 就拿到。本地够不着也不影响采料。
 
-| 源 | 用途 | 认证 |
+## 来源（公开、无需 API key）
+
+| 源 key | 用途 | 说明 |
 |---|---|---|
-| arXiv Atom API | 论文标题/摘要/作者 | 无 |
-| OpenAlex works API | 论文元数据/引用数/DOI | 无 |
-| Wikipedia search API | 词条标题/摘要片段 | 无 |
+| `arxiv` | 论文标题/摘要/作者 | arXiv Atom API |
+| `openalex` | 论文元数据/引用数/DOI | OpenAlex works API |
+| `wikipedia` | 词条标题/摘要 | Wikipedia search API |
+| `gnews` | 新闻/资讯标题·链接·日期·来源 | **Google News RSS 搜索**（替代爬 Google 搜索页，无需 key、结构化） |
 
-单源失败会**跳过并出声**，不影响其它源（见每次产出里的 `errors` 栏）。
+单源失败会跳过并在产出的 `errors` 栏出声，不影响其它源。
 
-## 怎么用
+## 三种用法
 
-**改主题**：编辑 `config/topics.json` 的 `topics`，提交即可。
+### 1. 取回已有资料
+```bash
+git clone https://github.com/2489742701/eca-knowledge-harvest.git
+cd eca-knowledge-harvest && git pull
+ls data/                       # 每次一目录：data/<UTC时间戳>/harvest.json
+```
 
-**临时拉指定词**（这也是符号机器"下令"的口）：
-在 GitHub 仓库 Actions 页手动 Run workflow 填 `topics`，或调 API：
+### 2. 在本地已存资料里搜索（不联网）
+```bash
+python scripts/search.py "knowledge graph"            # 人读
+python scripts/search.py "causal" --source gnews      # 只搜某源
+python scripts/search.py "graph" --json               # 机读（给 Agent）
+```
 
+### 3. 下令云端拉取新资料
+GitHub 仓库 Actions 页手动 Run workflow 填 `topics` / `sources`，或调 API：
 ```bash
 curl -X POST \
   -H "Authorization: Bearer <YOUR_TOKEN>" \
   -H "Accept: application/vnd.github+json" \
   https://api.github.com/repos/2489742701/eca-knowledge-harvest/actions/workflows/harvest.yml/dispatches \
-  -d '{"ref":"main","inputs":{"topics":"graph neural network,causal inference"}}'
+  -d '{"ref":"main","inputs":{"topics":"graph neural network,causal inference","sources":"gnews,arxiv"}}'
 ```
+`topics` / `sources` 都可留空（留空用 `config/topics.json` 的配置）。
+拉完自动 commit，稍后 `git pull` 取回。
 
-**本地取回**：
-```bash
-git pull
-ls data/            # 每次一目录：data/<UTC时间戳>/harvest.json
-```
+## 改主题源
+改 `config/topics.json` 的 `topics` / `sources` / `per_topic`，提交即可；定时跑会用新配置。
 
 ## 安全
-
-- 脚本**不读取**任何环境变量 token、`~/.git-credentials` 或个人凭据。
-- Action 提交产出只用 GitHub 内置的 `GITHUB_TOKEN`（`permissions.contents: write`）。
+- 采料脚本**不读**任何环境变量 token、`~/.git-credentials` 或个人凭据。
+- Action 提交只用 GitHub 内置 `GITHUB_TOKEN`（`permissions.contents: write`）。
 - `.gitignore` 挡住 token/key/credentials 类文件。
-- ⚠️ 这是**公开仓库**：只放可公开的东西；不要把任何私密资料提交进来。
+- ⚠️ **公开仓库**：不要把任何私密资料提交进来。

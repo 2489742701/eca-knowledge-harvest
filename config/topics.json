@@ -7,6 +7,6 @@
     "emergent intelligence",
     "analogical reasoning"
   ],
-  "sources": ["arxiv", "openalex", "wikipedia"],
+  "sources": ["arxiv", "openalex", "wikipedia", "gnews"],
   "per_topic": 3
 }

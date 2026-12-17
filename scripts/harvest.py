@@ -104,7 +104,26 @@ def fetch_wikipedia(topic: str, limit: int = 3):
     return out
 
 
-SOURCES = {"arxiv": fetch_arxiv, "openalex": fetch_openalex, "wikipedia": fetch_wikipedia}
+def fetch_gnews(topic: str, limit: int = 3):
+    """Google News RSS 搜索 → 标题/链接/日期/来源。无需 key，云端可达；失败交给上层跳过。"""
+    import xml.etree.ElementTree as ET
+    q = urllib.parse.quote(topic)
+    url = "https://news.google.com/rss/search?q=%s&hl=en-US&gl=US&ceid=US:en" % q
+    xml = _get_text(url)
+    root = ET.fromstring(xml)
+    out = []
+    for item in root.findall(".//item")[:limit]:
+        title = (item.findtext("title") or "").strip()
+        link = (item.findtext("link") or "").strip()
+        date = (item.findtext("pubDate") or "")[:16]
+        src_el = item.find("source")
+        source = (src_el.text or "") if src_el is not None else ""
+        out.append({"title": title, "url": link, "date": date, "source": source})
+    return out
+
+
+SOURCES = {"arxiv": fetch_arxiv, "openalex": fetch_openalex,
+           "wikipedia": fetch_wikipedia, "gnews": fetch_gnews}
 
 
 def load_topics():
@@ -123,6 +142,12 @@ def main():
         i = sys.argv.index("--topics")
         if i + 1 < len(sys.argv):
             topics = [t.strip() for t in sys.argv[i + 1].split(",") if t.strip()] or topics
+    if "--sources" in sys.argv:
+        i = sys.argv.index("--sources")
+        if i + 1 < len(sys.argv):
+            wanted = [s.strip() for s in sys.argv[i + 1].split(",") if s.strip()]
+            # 只认登记的源，忽略拼错的名字（不静默吞掉：下面对未知名出声）
+            sources = wanted or sources
     if "--limit" in sys.argv:
         i = sys.argv.index("--limit")
         if i + 1 < len(sys.argv):
