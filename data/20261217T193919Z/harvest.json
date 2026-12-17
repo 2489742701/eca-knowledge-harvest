@@ -1,0 +1,193 @@
+{
+ "stamp": "20261217T193919Z",
+ "topics": [
+  "knowledge graph",
+  "causal inference"
+ ],
+ "sources": [
+  "arxiv",
+  "openalex",
+  "wikipedia"
+ ],
+ "results": [
+  {
+   "topic": "knowledge graph",
+   "source": "arxiv",
+   "n": 3,
+   "items": [
+    {
+     "title": "AI Agent-Driven Framework for Automated Product Knowledge Graph Construction in E-Commerce",
+     "summary": "The rapid expansion of e-commerce platforms generates vast amounts of unstructured product data, creating significant challenges for information retrieval, recommendation systems, and data analytics. Knowledge Graphs (KGs) offer a structured, interpretable format to organize such data, yet constructing product-specific KGs remains a complex and manual process. This paper introduces a fully automated, AI agent-driven framework for constructing product knowledge graphs directly from unstructured product descriptions. Leveraging Large Language Models (LLMs), our method operates in three stages us",
+     "authors": [
+      "Dimitar Peshevski",
+      "Riste Stojanov",
+      "Dimitar Trajanov"
+     ],
+     "url": "http://arxiv.org/abs/2511.11017v1",
+     "published": "2025-11-14"
+    },
+    {
+     "title": "A Multi-Agent System for Semantic Mapping of Relational Data to Knowledge Graphs",
+     "summary": "Enterprises often maintain multiple databases for storing critical business data in siloed systems, resulting in inefficiencies and challenges with data interoperability. A key to overcoming these challenges lies in integrating disparate data sources, enabling businesses to unlock the full potential of their data. Our work presents a novel approach for integrating multiple databases using knowledge graphs, focusing on the application of large language models as semantic agents for mapping and connecting structured data across systems by leveraging existing vocabularies. The proposed methodolog",
+     "authors": [
+      "Milena Trajanoska",
+      "Riste Stojanov",
+      "Dimitar Trajanov"
+     ],
+     "url": "http://arxiv.org/abs/2511.06455v1",
+     "published": "2025-11-09"
+    },
+    {
+     "title": "Tax Knowledge Graph for a Smarter and More Personalized TurboTax",
+     "summary": "Most knowledge graph use cases are data-centric, focusing on representing data entities and their semantic relationships. There are no published success stories to represent large-scale complicated business logic with knowledge graph technologies. In this paper, we will share our innovative and practical approach to representing complicated U.S. and Canadian income tax compliance logic (calculations and rules) via a large-scale knowledge graph. We will cover how the Tax Knowledge Graph is constructed and automated, how it is used to calculate tax refunds, reasoned to find missing info, and nav",
+     "authors": [
+      "Jay Yu",
+      "Kevin McCluskey",
+      "Saikat Mukherjee"
+     ],
+     "url": "http://arxiv.org/abs/2009.06103v1",
+     "published": "2020-09-13"
+    }
+   ]
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "openalex",
+   "n": 3,
+   "items": [
+    {
+     "title": "Knowledge Graphs",
+     "year": 2021,
+     "cited_by_count": 4208,
+     "doi": "https://doi.org/10.1145/3447772",
+     "url": "https://openalex.org/W3010336026",
+     "type": "article"
+    },
+    {
+     "title": "Knowledge Graphs",
+     "year": 2021,
+     "cited_by_count": 277,
+     "doi": "https://doi.org/10.2200/s01125ed1v01y202109dsk022",
+     "url": "https://openalex.org/W4200329746",
+     "type": "article"
+    },
+    {
+     "title": "Knowledge Graphs: Opportunities and Challenges",
+     "year": 2023,
+     "cited_by_count": 1068,
+     "doi": "https://doi.org/10.1007/s10462-023-10465-9",
+     "url": "https://openalex.org/W4362579589",
+     "type": "article"
+    }
+   ]
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "wikipedia",
+   "n": 3,
+   "items": [
+    {
+     "title": "Knowledge graph",
+     "snippet": "In knowledge representation and reasoning, a knowledge graph is a knowledge base that uses a graph-structured data model or topology to represent and"
+    },
+    {
+     "title": "Knowledge Graph",
+     "snippet": "up knowledge graph in Wiktionary, the free dictionary. A knowledge graph is a knowledge base that uses a graph-structured data model. Knowledge Graph may"
+    },
+    {
+     "title": "Knowledge Graph (Google)",
+     "snippet": "The Knowledge Graph is a knowledge base from which Google serves relevant information in an infobox beside its search results. This allows the user to"
+    }
+   ]
+  },
+  {
+   "topic": "causal inference",
+   "source": "arxiv",
+   "n": 3,
+   "items": [
+    {
+     "title": "Causal inference via algebraic geometry: feasibility tests for functional causal structures with two binary observed variables",
+     "summary": "We provide a scheme for inferring causal relations from uncontrolled statistical data based on tools from computational algebraic geometry, in particular, the computation of Groebner bases. We focus on causal structures containing just two observed variables, each of which is binary. We consider the consequences of imposing different restrictions on the number and cardinality of latent variables and of assuming different functional dependences of the observed variables on the latent ones (in particular, the noise need not be additive). We provide an inductive scheme for classifying functional ",
+     "authors": [
+      "Ciarán M. Lee",
+      "Robert W. Spekkens"
+     ],
+     "url": "http://arxiv.org/abs/1506.03880v2",
+     "published": "2015-06-12"
+    },
+    {
+     "title": "OpportunityFinder: A Framework for Automated Causal Inference",
+     "summary": "We introduce OpportunityFinder, a code-less framework for performing a variety of causal inference studies with panel data for non-expert users. In its current state, OpportunityFinder only requires users to provide raw observational data and a configuration file. A pipeline is then triggered that inspects/processes data, chooses the suitable algorithm(s) to execute the causal study. It returns the causal impact of the treatment on the configured outcome, together with sensitivity and robustness results. Causal inference is widely studied and used to estimate the downstream impact of individua",
+     "authors": [
+      "Huy Nguyen",
+      "Prince Grover",
+      "Devashish Khatwani"
+     ],
+     "url": "http://arxiv.org/abs/2309.13103v1",
+     "published": "2023-09-22"
+    },
+    {
+     "title": "Causal Inference with Unobserved Confounding: A Mixture Learning Perspective",
+     "summary": "Unobserved confounding is a fundamental challenge in causal inference from observational data. This article develops a mixture-learning perspective, viewing latent confounders as sources of heterogeneity that induce mixture structure in observed data. Under suitable structural and identifiability assumptions, recovering the mixing distribution and component mechanisms enables estimation of interventional distributions and causal estimands. Using variants of Bernoulli mixtures as a running example, we contextualize mixture-learning techniques and their structural assumptions, and connect them t",
+     "authors": [
+      "Mansi Sood",
+      "Devavrat Shah"
+     ],
+     "url": "http://arxiv.org/abs/2609.23219v2",
+     "published": "2026-09-19"
+    }
+   ]
+  },
+  {
+   "topic": "causal inference",
+   "source": "openalex",
+   "n": 3,
+   "items": [
+    {
+     "title": "Statistics and Causal Inference",
+     "year": 1986,
+     "cited_by_count": 7422,
+     "doi": "https://doi.org/10.1080/01621459.1986.10478354",
+     "url": "https://openalex.org/W1978108654",
+     "type": "article"
+    },
+    {
+     "title": "A Survey on Causal Inference",
+     "year": 2021,
+     "cited_by_count": 821,
+     "doi": "https://doi.org/10.1145/3444944",
+     "url": "https://openalex.org/W3160537436",
+     "type": "article"
+    },
+    {
+     "title": "An Introduction to Causal Inference",
+     "year": 2010,
+     "cited_by_count": 855,
+     "doi": "https://doi.org/10.2202/1557-4679.1203",
+     "url": "https://openalex.org/W2145429839",
+     "type": "review"
+    }
+   ]
+  },
+  {
+   "topic": "causal inference",
+   "source": "wikipedia",
+   "n": 3,
+   "items": [
+    {
+     "title": "Causal inference",
+     "snippet": "larger system. The main difference between causal inference and inference of association is that causal inference analyzes the response of an effect variable"
+    },
+    {
+     "title": "Rubin causal model",
+     "snippet": "the &quot;fundamental problem of causal inference.&quot; Because of the fundamental problem of causal inference, unit-level causal effects cannot be directly observed"
+    },
+    {
+     "title": "Causal model",
+     "snippet": "among variables and to guide inference. By clarifying which variables should be included, excluded, or controlled for, causal models can improve the design"
+    }
+   ]
+  }
+ ],
+ "errors": []
+}
