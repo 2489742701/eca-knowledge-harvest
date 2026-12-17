@@ -60,6 +60,8 @@ curl -X POST \
 | 想找什么 | 用哪个源 |
 |---|---|
 | 学术论文/综述 | `arxiv`、`openalex`、`crossref`（DOI 全） |
+| 生物医学/生命科学 | `europepmc` |
+| 开放获取期刊 | `doaj` |
 | 概念定义/百科 | `wikipedia`、`wikipedia_zh`（中文） |
 | 最新资讯/新闻/Google 结果 | `gnews`（Google News RSS） |
 

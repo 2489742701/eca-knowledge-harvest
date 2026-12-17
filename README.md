@@ -26,7 +26,13 @@
 | `wikipedia` | 词条标题/摘要 | Wikipedia search API |
 | `wikipedia_zh` | 中文词条标题/摘要 | 中文 Wikipedia search API |
 | `crossref` | 论文 DOI/标题/期刊/年份 | Crossref works API |
+| `europepmc` | 生物医学/生命科学文献（含预印本、OA） | Europe PMC REST API |
+| `doaj` | 开放获取期刊文章 | DOAJ API |
 | `gnews` | 新闻/资讯标题·链接·日期·来源 | **Google News RSS 搜索**（替代爬 Google 搜索页，无需 key、结构化） |
+
+调研记录（2026-12-18 联网）：这批源都是免 key 的公开 API。 Semantic Scholar 匿名访问常被限流(429)、
+Google Scholar 无 API 且爬取易遇 CAPTCHA，故都不用；改写 Google News RSS 拿 Google 系结果。`dblp`/
+`wikidata`/`openlibrary`/`huggingface papers` 本地超时，暂未接入（需要时按同格式加函数即可）。
 
 单源失败会跳过并在产出的 `errors` 栏出声，不影响其它源。
 

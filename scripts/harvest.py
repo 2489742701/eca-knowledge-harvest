@@ -124,6 +124,46 @@ def fetch_crossref(topic: str, limit: int = 3):
     return out
 
 
+def fetch_europepmc(topic: str, limit: int = 3):
+    """Europe PMC REST → 生物医学/生命科学文献（含预印本、OA 全文）。免 key，本地实测 200。"""
+    q = urllib.parse.quote(topic)
+    url = ("https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%s"
+           "&format=json&pageSize=%d&resultType=lite" % (q, limit))
+    data = _get_json(url)
+    out = []
+    for r in (data.get("resultList", {}).get("result") or []):
+        out.append({
+            "title": r.get("title"),
+            "doi": r.get("doi"),
+            "pmid": r.get("id"),
+            "source": r.get("source"),
+            "year": r.get("pubYear"),
+            "cited_by_count": r.get("citedByCount"),
+            "url": ("https://europepmc.org/article/%s/%s" % (r.get("source"), r.get("id")))
+                   if r.get("id") else None,
+        })
+    return out
+
+
+def fetch_doaj(topic: str, limit: int = 3):
+    """DOAJ API → 开放获取期刊文章。免 key，本地实测 200。"""
+    q = urllib.parse.quote(topic)
+    url = "https://doaj.org/api/search/articles/%s?pageSize=%d" % (q, limit)
+    data = _get_json(url)
+    out = []
+    for hit in (data.get("results") or []):
+        bib = (hit.get("bibjson") or {})
+        out.append({
+            "title": bib.get("title"),
+            "doi": bib.get("identifier") and next((i.get("id") for i in bib["identifier"]
+                                                    if i.get("type") == "doi"), None),
+            "journal": (bib.get("journal") or {}).get("title"),
+            "year": bib.get("year"),
+            "url": (bib.get("link") or [{}])[0].get("url") if bib.get("link") else None,
+        })
+    return out
+
+
 def fetch_wikipedia_zh(topic: str, limit: int = 3):
     """中文 Wikipedia 搜索 API → 词条标题 + 摘要。云端可达。"""
     q = urllib.parse.quote(topic)
@@ -158,7 +198,8 @@ def fetch_gnews(topic: str, limit: int = 3):
 
 SOURCES = {"arxiv": fetch_arxiv, "openalex": fetch_openalex,
            "wikipedia": fetch_wikipedia, "wikipedia_zh": fetch_wikipedia_zh,
-           "crossref": fetch_crossref, "gnews": fetch_gnews}
+           "crossref": fetch_crossref, "europepmc": fetch_europepmc,
+           "doaj": fetch_doaj, "gnews": fetch_gnews}
 
 
 # ---------- 去重（云端做，产出即干净）----------
