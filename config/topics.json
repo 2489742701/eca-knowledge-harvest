@@ -1,0 +1,12 @@
+{
+  "_说明": "采料主题词表 —— 想拉什么就改这里，或用 workflow_dispatch 的 topics 参数临时覆盖。拉到的是公开学术条目的元数据/摘要，不是全文；落到 data/<时间戳>/harvest.json。",
+  "topics": [
+    "knowledge graph",
+    "symbolic reasoning",
+    "cognitive architecture",
+    "emergent intelligence",
+    "analogical reasoning"
+  ],
+  "sources": ["arxiv", "openalex", "wikipedia"],
+  "per_topic": 3
+}

@@ -1,0 +1,48 @@
+name: harvest-knowledge
+
+# 定时拉取 + 手动/API 触发两种入口。
+# 手动触发可由符号机器调 GitHub API 完成（workflow_dispatch），实现"下令拉取"。
+on:
+  schedule:
+    - cron: "17 3 * * *"        # 每天 UTC 03:17（海外 runner 时段），可改
+  workflow_dispatch:
+    inputs:
+      topics:
+        description: "临时主题词（逗号分隔）；留空则用 config/topics.json"
+        required: false
+        default: ""
+
+permissions:
+  contents: write               # 仅用内置 GITHUB_TOKEN 把产出 commit 回来，不用任何个人 token
+
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Pull knowledge (public academic APIs only)
+        run: |
+          ARGS=""
+          if [ -n "${{ github.event.inputs.topics }}" ]; then
+            ARGS="--topics ${{ github.event.inputs.topics }}"
+          fi
+          python scripts/harvest.py $ARGS
+
+      - name: Commit harvested data
+        run: |
+          git config user.name "eca-harvest-bot"
+          git config user.email "eca-harvest-bot@users.noreply.github.com"
+          git add -A data/ config/topics.json
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "chore: harvest $(date -u +%Y%m%dT%H%M%SZ)"
+            git push
+          fi

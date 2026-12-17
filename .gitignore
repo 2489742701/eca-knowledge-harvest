@@ -1,0 +1,14 @@
+# 安全铁线：任何凭据/token/密钥都不许进这个公开仓库。
+*.token
+*.key
+*.pem
+credentials*
+*credential*
+.git-credentials
+.env
+.env.*
+secrets*
+
+# Python 运行产物
+__pycache__/
+*.pyc
