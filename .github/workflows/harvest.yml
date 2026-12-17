@@ -31,7 +31,7 @@ jobs:
         env:
           TOPICS: ${{ github.event.inputs.topics }}
         run: |
-          # 用环境变量传参：直接把 ${{ }} 插进命令行会被 shell 按空格拆词，
+          # 用环境变量传参：把表达式直接插进命令行会被 shell 按空格拆词，
           # 导致 "knowledge graph,causal inference" 只剩 "knowledge"。
           # env 传递同时避免 workflow 命令注入。
           if [ -n "$TOPICS" ]; then
