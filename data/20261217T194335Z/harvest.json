@@ -1,0 +1,37 @@
+{
+ "stamp": "20261217T194335Z",
+ "topics": [
+  "knowledge"
+ ],
+ "sources": [
+  "gnews"
+ ],
+ "results": [
+  {
+   "topic": "knowledge",
+   "source": "gnews",
+   "n": 3,
+   "items": [
+    {
+     "title": "AG Blanche says he has no knowledge on Alice Huang indictment - Axios",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUUNqcmpaTElkSVMxemJRbFhOX1E1dDZpbGZxdTRKXzRqcEJzbTA0QjV5OGUwTmFsU1c4LS0tM2FJMV84bXFEY0VmNzN0OFlsQi0wRk1HVzBGc0tGdXJsUTVFdmhmYmtWQXFzVkI3WWF3MGFSNzdPTklBWkktZndMWVlDbmFpNzl2?oc=5",
+     "date": "Thu, 17 Dec 2026",
+     "source": "Axios"
+    },
+    {
+     "title": "DOJ: Damon Jones sold injury info from Ty Lue without Clippers coach's knowledge - ESPN",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTXJ5dlUxRm9GLVoxcmdTVmJ0ZkgzS1pvck1PSE14RXgxQmtTNU1Fcy1jeFJqaDZzYlZjSG5HUllpR1pXVDNjU19XU1BFaDRWdDQyX3QtZVJ4TVUtblcweTl0bDV0YjR3b0VhMGhGdWZzbExFci1tOXhuWm9TTWYtOHUyM2VvTGJjUW5wLQ?oc=5",
+     "date": "Wed, 16 Dec 2026",
+     "source": "ESPN"
+    },
+    {
+     "title": "The law needs to protect both AI innovation and human knowledge | Stephen LaPorte - The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ1NGNXJod1Z5VHhVRGpIc1NXblBRUlZ0QzdudVhuWVZ4a2M3V1gzWFRVRXcwOTBTTmRmM1hyMThxc0IwYmhxOG1tVW44aHp1WnF5Z3dncXJtdXpxRGtTNlRTR29SbTREd0Q2TDdTN2p4dFA0SjV6Mk9lUlgyUzhoWWtn?oc=5",
+     "date": "Thu, 17 Dec 2026",
+     "source": "The Guardian"
+    }
+   ]
+  }
+ ],
+ "errors": []
+}
