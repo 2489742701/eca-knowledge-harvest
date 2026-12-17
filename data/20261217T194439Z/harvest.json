@@ -1,0 +1,37 @@
+{
+ "stamp": "20261217T194439Z",
+ "topics": [
+  "knowledge graph"
+ ],
+ "sources": [
+  "gnews"
+ ],
+ "results": [
+  {
+   "topic": "knowledge graph",
+   "source": "gnews",
+   "n": 3,
+   "items": [
+    {
+     "title": "Why You Should Build Your Own Knowledge Graph – 6 SEO Benefits Without A Vendor - Search Engine Journal",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNakpsNVgydWpqaGxZQ29VX1VjT3ZpbUJ0Nk8tZVRkX3RDeU4yUWVKaUFTVXNzZE42VHF3SGxQT01DRW1STGR5M1dCcXo4b1FvYVZ1WnNfUkRsNk9jOVNwYkZETnQ5RDdkTnYtakk1UzZFUkxETVBlQ0E4VGV3TGg2TWpUVk11SWdyeUpOUkxjYVlXZw?oc=5",
+     "date": "Mon, 14 Dec 2026",
+     "source": "Search Engine Journal"
+    },
+    {
+     "title": "Base Launches Orbit, the First AI Platform to Run the Post-Sale Lifecycle, From Onboarding to Expansion and Advocacy - The Des Moines Register",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPdDlpRmI3MkdJQkRJRTBzekdNdzhtSUE1S3RSbmRjc1hHeXIzT09BZE5JeVBySXNSMjcxR2pJWDlfS0xOMHFhYzJoVms4ZWdxOVN3eFVPd2lMLS1ZeXhuVmxCNzNzRWFwTk9mRWE2VTZGWTlwY21MZmVJMXlTQlZpRFU0UkRpNHZPcjgwbDJuYk1mM3hjcmUxOVlzSU9PLWF2aElXZDhyZEZhZU40S1o0Q25XZUlJaVpSVmVJSjQ1TUdzejQ0WGljb0VNaWpzdXNqQUFzbGhfakQzMUJIWTR3VEpiTDhLS0E5NjRQeEsySjd2X3dDZ2dDU0hkejZ2RWJDQWd4Z2V1Zw?oc=5",
+     "date": "Thu, 17 Dec 2026",
+     "source": "The Des Moines Register"
+    },
+    {
+     "title": "Navigating a Neo4j Knowledge Graph with Jev - Neo4j",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0VUUyZzlQejZwdDZoaW9RcURJRklVWEdPNE1SQUdxVVM0Zng4R3ptRnhqWnZ5d0Z2S2xuMnVmN1pXZEVjVmJXVlVOdFc5azdWRFNCSDdsTkVkQ2VFRTZxTmdEVS1zTDVHeUFPUEx2R2xyRm4waUpsTlM2VUtndw?oc=5",
+     "date": "Sun, 20 Sep 2026",
+     "source": "Neo4j"
+    }
+   ]
+  }
+ ],
+ "errors": []
+}
