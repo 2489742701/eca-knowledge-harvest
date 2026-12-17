@@ -1,0 +1,299 @@
+{
+ "stamp": "20261217T223026Z",
+ "topics": [
+  "gravitational wave",
+  "topological insulator"
+ ],
+ "sources": [
+  "arxiv",
+  "openalex",
+  "crossref",
+  "wikipedia",
+  "gnews"
+ ],
+ "results": [
+  {
+   "topic": "gravitational wave",
+   "source": "arxiv",
+   "n": 3,
+   "items": [
+    {
+     "title": "Repeated Bursts: Gravitational Waves from Highly Eccentric Binaries",
+     "summary": "Compact object binaries formed from dynamics interactions will generically have non-zero orbital eccentricity. The gravitational waves from such binaries can change drastically depending on how large the eccentricity is, ranging from emitted in small a subset of orbital harmonics at low eccentricities, to being concentrated into intense bursts of radiation from each pericenter passage at large eccentricities. Gravitational waves from such highly eccentric binaries present themselves an intriguing systems for probing fundamental physics, but also present interesting challenges in terms of detec",
+     "authors": [
+      "Nicholas Loutrel"
+     ],
+     "url": "http://arxiv.org/abs/2009.11332v2",
+     "published": "2020-09-23"
+    },
+    {
+     "title": "Testing the nature of dark compact objects with gravitational waves",
+     "summary": "Within Einstein's theory of gravity, any compact object heavier than a few solar masses must be a black hole. Any observation showing otherwise would imply either new physics beyond General Relativity or new exotic matter fields beyond the Standard Model, and might provide a portal to understand some puzzling properties of a black hole. We give a short overview on tests of the nature of dark compact objects with present and future gravitational-wave observations, including inspiral tests of the multipolar structure of compact objects and of their tidal deformability, ringdown tests, and search",
+     "authors": [
+      "Elisa Maggio",
+      "Paolo Pani",
+      "Guilherme Raposo"
+     ],
+     "url": "http://arxiv.org/abs/2105.06410v1",
+     "published": "2021-05-13"
+    },
+    {
+     "title": "Space-based Gravitational Wave Observatories",
+     "summary": "In this article, which will appear as a chapter in the Handbook of Gravitational Wave Astronomy, we will describe the detection of gravitational waves with space-based interferometric gravitational wave observatories. We will provide an overview of the key technologies underlying their operation, illustrated using the specific example of the Laser Interferometer Space Antenna (LISA). We will then give an overview of data analysis strategies for space-based detectors, including a description of time-delay interferometry, which is required to suppress laser frequency noise to the necessary level",
+     "authors": [
+      "Jonathan R Gair",
+      "Martin Hewitson",
+      "Antoine Petiteau",
+      "Guido Mueller"
+     ],
+     "url": "http://arxiv.org/abs/2201.10593v1",
+     "published": "2022-01-25"
+    }
+   ]
+  },
+  {
+   "topic": "gravitational wave",
+   "source": "openalex",
+   "n": 3,
+   "items": [
+    {
+     "title": "On gravitational waves",
+     "year": 1937,
+     "cited_by_count": 813,
+     "doi": "https://doi.org/10.1016/s0016-0032(37)90583-0",
+     "url": "https://openalex.org/W2028805543",
+     "type": "article"
+    },
+    {
+     "title": "Gravitational wave astronomy",
+     "year": 1999,
+     "cited_by_count": 292,
+     "doi": "https://doi.org/10.1088/0264-9381/16/12a/307",
+     "url": "https://openalex.org/W2044098444",
+     "type": "article"
+    },
+    {
+     "title": "The gravitational-wave physics",
+     "year": 2017,
+     "cited_by_count": 223,
+     "doi": "https://doi.org/10.1093/nsr/nwx029",
+     "url": "https://openalex.org/W2594311517",
+     "type": "article"
+    }
+   ]
+  },
+  {
+   "topic": "gravitational wave",
+   "source": "crossref",
+   "n": 3,
+   "items": [
+    {
+     "title": "Gravitational-wave detectors",
+     "doi": "10.1201/9781420034257-5",
+     "year": 2001,
+     "journal": "Gravitational Waves",
+     "type": "book-chapter",
+     "url": "https://doi.org/10.1201/9781420034257-5"
+    },
+    {
+     "title": "Gravitational Wave Astronomy",
+     "doi": "10.1142/9789813146198_0015",
+     "year": 2017,
+     "journal": "Fundamentals of Interferometric Gravitational Wave Detectors",
+     "type": "book-chapter",
+     "url": "https://doi.org/10.1142/9789813146198_0015"
+    },
+    {
+     "title": "Search for gravitational wave signals emitted by magnetars and the stochastic gravitational wave background",
+     "doi": "10.70675/1dce2a98z1d2cz4f75za3d0zd41a693697a4",
+     "year": null,
+     "journal": null,
+     "type": "dissertation",
+     "url": "https://doi.org/10.70675/1dce2a98z1d2cz4f75za3d0zd41a693697a4"
+    }
+   ]
+  },
+  {
+   "topic": "gravitational wave",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "gravitational wave",
+   "source": "gnews",
+   "n": 3,
+   "items": [
+    {
+     "title": "LIGO, Virgo and KAGRA detect nearly 500 gravitational-wave signals - Phys.org",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VSW5ldmJrX1BCU2Zqc1c3TVhtRnRMc0daUjlTbW82eURqSWNrUGdkWV8zdE1xdTJ1dlJFa1k3UVZ5QldhMEpZYVJTVVR1OUl1bEl4aUZnNy1COEFrU1NPNFdkYWZjQ21Eb1I3OHd1VEVranc?oc=5",
+     "date": "Thu, 17 Dec 2026",
+     "source": "Phys.org"
+    },
+    {
+     "title": "Black hole detection now reaching deep space for URI researchers – Rhody Today - The University of Rhode Island",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUHlNV1VtdS16V2lWQkxxdTBPUVprLVB2ZEpuVXY2UzU5cXdPelJ4a3pvRTVhdmljT21kYU96ZlBaTUJaMzktZUlvdzJvaU9BQlZQZkJkMVB5dThXcy1iZXB4Z1dhN2k3YVE5T29VYnRqaklmRExPVS1pNmV4Wk9aX1ZtWFNESFVUdXBCMGJITl9ndHZ0MVFXS2lieUhPc2s?oc=5",
+     "date": "Wed, 16 Dec 2026",
+     "source": "The University of Rhode Island"
+    },
+    {
+     "title": "100 New Gravitational Waves Challenge Our Understanding Of Black Holes And The Whole Universe - IFLScience",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQkpPZzZLVHMtQlZFOFAxVFJQUGhsUDRZU3M0OFBmUUZMVi0yYjhYSVpjd0llY0phMWpfcld0eGVnWEJfWkRlWGN0UnF1d1lHMHo3REJ4a0ZqQy1GeS1fYVBZQjdFbS1NOUtIeEh6dDNSUVptUmJzd25ES0xWQklnWDJTYkRRMWNNalFvcE5sanJ3RE5ycXpSNGpSWUhUVFdLbVNFWWhTeGZvbU5TZEs5ZEwyUDYxbldUZ1l3Z0hucnpIMGEx?oc=5",
+     "date": "Thu, 17 Dec 2026",
+     "source": "IFLScience"
+    }
+   ]
+  },
+  {
+   "topic": "topological insulator",
+   "source": "arxiv",
+   "n": 3,
+   "items": [
+    {
+     "title": "Strained topological insulator spin field effect transistor",
+     "summary": "The notion of a spin field effect transistor, where transistor action is realized by manipulating the spin degree of freedom of charge carriers instead of the charge degree of freedom, has captivated researchers for at least three decades. These transistors are usually implemented by modulating the spin orbit interaction in a two- or one-dimensional semiconductor structure with an electrostatic potential, which then causes controlled spin precession in the transistor's channel that modulates the current flowing between two ferromagnetic (spin-polarized) source and drain contacts. Here, we intr",
+     "authors": [
+      "Supriyo Bandyopadhyay"
+     ],
+     "url": "http://arxiv.org/abs/2210.13612v2",
+     "published": "2022-10-24"
+    },
+    {
+     "title": "Cyclotron Resonance in Topological Insulators: Non-Relativistic Effects",
+     "summary": "The low-energy Hamiltonian used to describe the dynamics of the helical Dirac fermions on the surface of a topological insulator contains a subdominant non-relativistic (Schrödinger) contribution. This term can have an important effect on some properties while having no effect on others. The Hall plateaus retain the same relativistic quantization as the pure Dirac case. The height of the universal interband background conductivity is unaltered, but its onset is changed. However, the non-relativistic term leads directly to particle-hole asymmetry. It also splits the interband magneto-optical li",
+     "authors": [
+      "Calvin J. Tabert",
+      "J. P. Carbotte"
+     ],
+     "url": "http://arxiv.org/abs/1509.07782v1",
+     "published": "2015-09-25"
+    },
+    {
+     "title": "Minimal Fractional Topological Insulator in half-filled conjugate moiré Chern bands",
+     "summary": "We propose a \"minimal\" fractional topological insulator (mFTI), motivated by the recent experimental report on the signatures of FTI at total filling factor $ν_{\\rm tot} = 3$ in a transition metal dichalcogenide moiré system. The observed FTI at $ν_{\\rm tot} = 3$ is likely given by a topological state living in a pair of half-filled conjugate Chern bands with Chern numbers $C=\\pm 1$ on top of another pair of fully-filled conjugate Chern bands. We propose the mFTI as a strong candidate topological state in the half-filled conjugate Chern bands. The mFTI is characterized by the following feature",
+     "authors": [
+      "Chao-Ming Jian",
+      "Meng Cheng",
+      "Cenke Xu"
+     ],
+     "url": "http://arxiv.org/abs/2403.07054v3",
+     "published": "2024-03-11"
+    }
+   ]
+  },
+  {
+   "topic": "topological insulator",
+   "source": "openalex",
+   "n": 3,
+   "items": [
+    {
+     "title": "Colloquium: Topological insulators",
+     "year": 2010,
+     "cited_by_count": 22661,
+     "doi": "https://doi.org/10.1103/revmodphys.82.3045",
+     "url": "https://openalex.org/W2102074887",
+     "type": "article"
+    },
+    {
+     "title": "Topological insulators and superconductors",
+     "year": 2011,
+     "cited_by_count": 16254,
+     "doi": "https://doi.org/10.1103/revmodphys.83.1057",
+     "url": "https://openalex.org/W2020332193",
+     "type": "article"
+    },
+    {
+     "title": "Topological Insulator Materials",
+     "year": 2013,
+     "cited_by_count": 2016,
+     "doi": "https://doi.org/10.7566/jpsj.82.102001",
+     "url": "https://openalex.org/W1968721422",
+     "type": "article"
+    }
+   ]
+  },
+  {
+   "topic": "topological insulator",
+   "source": "crossref",
+   "n": 3,
+   "items": [
+    {
+     "title": "Manipulation of Dirac Cone in Topological Insulator/Topological Insulator Heterostructure",
+     "doi": "10.1021/acsaelm.0c00918.s001",
+     "year": null,
+     "journal": null,
+     "type": "component",
+     "url": "https://doi.org/10.1021/acsaelm.0c00918.s001"
+    },
+    {
+     "title": "Topological Hall Effect in a Topological Insulator Interfaced with a Magnetic Insulator",
+     "doi": "10.1021/acs.nanolett.0c03195.s001",
+     "year": null,
+     "journal": null,
+     "type": "component",
+     "url": "https://doi.org/10.1021/acs.nanolett.0c03195.s001"
+    },
+    {
+     "title": "Graphene as a Topological Insulator: Anomalous Hall Effect",
+     "doi": "10.1017/9781009053778.007",
+     "year": 2024,
+     "journal": "Quantum Hall Effect",
+     "type": "other",
+     "url": "https://doi.org/10.1017/9781009053778.007"
+    }
+   ]
+  },
+  {
+   "topic": "topological insulator",
+   "source": "wikipedia",
+   "n": 3,
+   "items": [
+    {
+     "title": "Topological insulator",
+     "snippet": "But in a topological insulator, these bands are, in an informal sense, &quot;twisted&quot;, relative to a trivial insulator. The topological insulator cannot be"
+    },
+    {
+     "title": "Periodic table of topological insulators and topological superconductors",
+     "snippet": "periodic table of topological insulators and topological superconductors, also called tenfold classification of topological insulators and superconductors"
+    },
+    {
+     "title": "Photonic topological insulator",
+     "snippet": "analogues of electronic topological phases studied in condensed matter physics. Similar to electronic topological insulators, the photonic counterpart"
+    }
+   ]
+  },
+  {
+   "topic": "topological insulator",
+   "source": "gnews",
+   "n": 3,
+   "items": [
+    {
+     "title": "Curvature-Modified Quantum Transport in a Magnetic Topological Insulator - Nature",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qU1pBcUs0QzVCOW1GTlBxZG5sdlRUR1NUUk5sdkpERFNTMnJyeC1VX1dvT3p4aGZEaV9RbVdsa3ZWWXBjRXE2VzZuQTZhdGYzTGtkWmNpa1BBNFFkTkFF?oc=5",
+     "date": "Tue, 15 Dec 2026",
+     "source": "Nature"
+    },
+    {
+     "title": "Anomalous quantum oscillations reveal new physics in a topological insulator - Phys.org",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLVc3RjZ5TTVzc1VzaTNDSEIwdXZxa3h5OU8wa2ZUY0luQUJVNjBZWU04dl9UZE5ldkdRLWVfMDBSMFQ3TkhUbWFYalNVT1pPakEtZTQ0NmtvUTdNcTRlMWMxQjJDZm8tQWstTmtuOE5uS0pzcTg3SzBXMzhzSFFDR2pJcFN4WUk?oc=5",
+     "date": "Mon, 17 Aug 2026",
+     "source": "Phys.org"
+    },
+    {
+     "title": "Sketching Temporary Circuits With A Light-Triggered Floquet Topological Insulator - Hackaday",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWC1IWnEyakNPdDgyVTRiczVKWGFXVE1JWUpRQ212NHBJNEk0QTJ6UEVDS1B4RE5EY1F2QkR6T0VHYnJUSWtfQjBIcFl0aC1USGFqMUJqZ21GclRSR3g4WUZ5d1pqVHU1WjRTRHRDeHlRdzFaSGJCbm1RRmxKeUdnOENWYW1mRFBZWk81bEJ3UGZXc2tGNm1uRjhJVTlTTFNiUW8tVEZoX1oxV3BUaFVndG9BYTk?oc=5",
+     "date": "Mon, 03 Aug 2026",
+     "source": "Hackaday"
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "dedup": {
+  "removed_history": 0,
+  "removed_within_batch": 0,
+  "history_pool_size": 58,
+  "rule": "DOI优先/否则归一化标题; 不可判保留; 去掉的留审计不静默丢",
+  "samples": []
+ }
+}
