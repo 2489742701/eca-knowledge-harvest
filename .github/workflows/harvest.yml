@@ -28,12 +28,17 @@ jobs:
           python-version: "3.11"
 
       - name: Pull knowledge (public academic APIs only)
+        env:
+          TOPICS: ${{ github.event.inputs.topics }}
         run: |
-          ARGS=""
-          if [ -n "${{ github.event.inputs.topics }}" ]; then
-            ARGS="--topics ${{ github.event.inputs.topics }}"
+          # 用环境变量传参：直接把 ${{ }} 插进命令行会被 shell 按空格拆词，
+          # 导致 "knowledge graph,causal inference" 只剩 "knowledge"。
+          # env 传递同时避免 workflow 命令注入。
+          if [ -n "$TOPICS" ]; then
+            python scripts/harvest.py --topics "$TOPICS"
+          else
+            python scripts/harvest.py
           fi
-          python scripts/harvest.py $ARGS
 
       - name: Commit harvested data
         run: |
