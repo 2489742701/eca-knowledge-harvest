@@ -1,0 +1,214 @@
+{
+ "stamp": "20261217T195725Z",
+ "topics": [
+  "knowledge graph",
+  "causal inference"
+ ],
+ "sources": [
+  "arxiv",
+  "openalex",
+  "crossref",
+  "wikipedia",
+  "gnews"
+ ],
+ "results": [
+  {
+   "topic": "knowledge graph",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "crossref",
+   "n": 3,
+   "items": [
+    {
+     "title": "Some Meta-Graph Structures: Mixed Graph, DiHyperGraph, Knowledge Graph, Intersection Graph, and Chemical Graph",
+     "doi": "10.26434/chemrxiv-2025-9pxz7",
+     "year": 2025,
+     "journal": null,
+     "type": "posted-content",
+     "url": "https://doi.org/10.26434/chemrxiv-2025-9pxz7"
+    },
+    {
+     "title": "XR4DRAMA Knowledge Graph: A Knowledge Graph for Media Planning",
+     "doi": "10.5220/0011621600003393",
+     "year": 2023,
+     "journal": "Proceedings of the 15th International Conference on Agents and Artificial Intelligence",
+     "type": "proceedings-article",
+     "url": "https://doi.org/10.5220/0011621600003393"
+    },
+    {
+     "title": "VKG2AG : Generating Automated Knowledge-Enriched Attack Graph (AG) from Vulnerability Knowledge Graph (VKG)",
+     "doi": "10.5220/0013526700003979",
+     "year": 2025,
+     "journal": "Proceedings of the 22nd International Conference on Security and Cryptography",
+     "type": "proceedings-article",
+     "url": "https://doi.org/10.5220/0013526700003979"
+    }
+   ]
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "causal inference",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "causal inference",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "causal inference",
+   "source": "crossref",
+   "n": 3,
+   "items": [
+    {
+     "title": "Enhancing Causal Inference in Comparisons",
+     "doi": "10.1057/9781137271327.0009",
+     "year": null,
+     "journal": "Case Studies and Causal Inference",
+     "type": "book-chapter",
+     "url": "https://doi.org/10.1057/9781137271327.0009"
+    },
+    {
+     "title": "Uncertainty and Complexity in Causal Inference",
+     "doi": "10.7551/mitpress/14244.003.0013",
+     "year": 2023,
+     "journal": "Causal Inference",
+     "type": "book-chapter",
+     "url": "https://doi.org/10.7551/mitpress/14244.003.0013"
+    },
+    {
+     "title": "Qualitative Causal Inference",
+     "doi": "10.1017/9781009769532.006",
+     "year": 2026,
+     "journal": "Qualitative Causal Inference and Explanation",
+     "type": "book-part",
+     "url": "https://doi.org/10.1017/9781009769532.006"
+    }
+   ]
+  },
+  {
+   "topic": "causal inference",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "causal inference",
+   "source": "gnews",
+   "n": 3,
+   "items": [
+    {
+     "title": "Dark Causal Inference: Why Most Causal Inference in Epidemiology is Invisible - Harvard T.H. Chan School of Public Health",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWDBxdjJmZVBobGZBQ0dZNUN3Qm0tcDN3Q2xieU8tOVNSTGdWaGlTa1VfWElqbng1QWVxX3NCQWhLSzBnZEMyTVhIVnhWd0hmaWVzYWZpc2JFOFZsQlZNcHptcDhyZUtuRURuSHhteW1FVXpfbjlSelRFaTNHdnRFSUVjU0NpZVVwVEx3enlhZTdDeDN5dUZuOTlKRjhPQUpjU1dDaUJpMmRyYzVUNV80d2o3X0IzTnIwWGdhNUpZZw?oc=5",
+     "date": "Wed, 23 Sep 2026",
+     "source": "Harvard T.H. Chan School of Public Health"
+    },
+    {
+     "title": "Causal inference for multiple risk factors and diseases from genomics data - Nature",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jRTlNSjZiM3BoTjhMX3MwbTBVeUxuM0xpTEhsOEl3VHlLY3NpQjZOQ05kOEZfQU5LdHliR29NLWRmR3dPam8tVjBBZTZMSWx2OHBUMVVCc3N0OVdNaUtZ?oc=5",
+     "date": "Tue, 25 Aug 2026",
+     "source": "Nature"
+    },
+    {
+     "title": "Survey Statistics: regression with survey data - Columbia University",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcFd4Vlc2bHBvUzhZV3FpdUVFbHB2bkxydXFnLXFCOHQ3WHZ2WnZaN1pQYVZ6MEF1cndPWU1DZnp6R3JnUGhZVGJqZ25fY1VhZVd2U21QTWRGenlRWVVGb2EtOVZ4UExSQ0JXcFBVYzcxZkhyLThsV285YTBhRExBMU5GS2JSVTlPN05WODh3TVoxd1hkSmc3OElBMWk?oc=5",
+     "date": "Tue, 15 Dec 2026",
+     "source": "Columbia University"
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "dedup": {
+  "removed_history": 21,
+  "removed_within_batch": 0,
+  "history_pool_size": 23,
+  "rule": "DOI优先/否则归一化标题; 不可判保留; 去掉的留审计不静默丢",
+  "samples": [
+   {
+    "title": "AI Agent-Driven Framework for Automated Product Knowledge Graph Construction in ",
+    "source": "arxiv",
+    "why": "history",
+    "fp": "title:aiagentdrivenframeworkforautomatedproductknowledgegrap"
+   },
+   {
+    "title": "A Multi-Agent System for Semantic Mapping of Relational Data to Knowledge Graphs",
+    "source": "arxiv",
+    "why": "history",
+    "fp": "title:amultiagentsystemforsemanticmappingofrelationaldatatok"
+   },
+   {
+    "title": "Tax Knowledge Graph for a Smarter and More Personalized TurboTax",
+    "source": "arxiv",
+    "why": "history",
+    "fp": "title:taxknowledgegraphforasmarterandmorepersonalizedturbota"
+   },
+   {
+    "title": "Knowledge Graphs",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.1145/3447772"
+   },
+   {
+    "title": "Knowledge Graphs",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.2200/s01125ed1v01y202109dsk022"
+   },
+   {
+    "title": "Knowledge Graphs: Opportunities and Challenges",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.1007/s10462-023-10465-9"
+   },
+   {
+    "title": "Knowledge graph",
+    "source": "wikipedia",
+    "why": "history",
+    "fp": "title:knowledgegraph"
+   },
+   {
+    "title": "Knowledge Graph",
+    "source": "wikipedia",
+    "why": "history",
+    "fp": "title:knowledgegraph"
+   },
+   {
+    "title": "Knowledge Graph (Google)",
+    "source": "wikipedia",
+    "why": "history",
+    "fp": "title:knowledgegraphgoogle"
+   },
+   {
+    "title": "Why You Should Build Your Own Knowledge Graph – 6 SEO Benefits Without A Vendor ",
+    "source": "gnews",
+    "why": "history",
+    "fp": "title:whyyoushouldbuildyourownknowledgegraph6seobenefitswith"
+   }
+  ]
+ }
+}
