@@ -104,6 +104,40 @@ def fetch_wikipedia(topic: str, limit: int = 3):
     return out
 
 
+def fetch_crossref(topic: str, limit: int = 3):
+    """Crossref works API → 论文 DOI/标题/年份/期刊。无需 key；本地可达但偏慢。"""
+    q = urllib.parse.quote(topic)
+    url = ("https://api.crossref.org/works?query=%s&rows=%d"
+           "&select=DOI,title,published,container-title,type,URL" % (q, limit))
+    data = _get_json(url, timeout=45)
+    out = []
+    for w in (data.get("message", {}).get("items") or []):
+        titles = w.get("title") or []
+        out.append({
+            "title": titles[0] if titles else "",
+            "doi": w.get("DOI"),
+            "year": ((w.get("published") or {}).get("date-parts") or [[None]])[0][0],
+            "journal": (w.get("container-title") or [None])[0],
+            "type": w.get("type"),
+            "url": w.get("URL"),
+        })
+    return out
+
+
+def fetch_wikipedia_zh(topic: str, limit: int = 3):
+    """中文 Wikipedia 搜索 API → 词条标题 + 摘要。云端可达。"""
+    q = urllib.parse.quote(topic)
+    url = ("https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%s"
+           "&srlimit=%d&format=json" % (q, limit))
+    data = _get_json(url)
+    import re
+    out = []
+    for r in (data.get("query", {}).get("search") or []):
+        out.append({"title": r.get("title"),
+                    "snippet": re.sub(r"<[^>]+>", "", r.get("snippet", ""))[:400]})
+    return out
+
+
 def fetch_gnews(topic: str, limit: int = 3):
     """Google News RSS 搜索 → 标题/链接/日期/来源。无需 key，云端可达；失败交给上层跳过。"""
     import xml.etree.ElementTree as ET
@@ -123,7 +157,80 @@ def fetch_gnews(topic: str, limit: int = 3):
 
 
 SOURCES = {"arxiv": fetch_arxiv, "openalex": fetch_openalex,
-           "wikipedia": fetch_wikipedia, "gnews": fetch_gnews}
+           "wikipedia": fetch_wikipedia, "wikipedia_zh": fetch_wikipedia_zh,
+           "crossref": fetch_crossref, "gnews": fetch_gnews}
+
+
+# ---------- 去重（云端做，产出即干净）----------
+def _norm_title(s: str) -> str:
+    """标题归一化：NFKC + 小写 + 只留字母数字与汉字。跨源撞题的判据。"""
+    import re
+    import unicodedata
+    s = unicodedata.normalize("NFKC", s or "").lower()
+    return re.sub(r"[^0-9a-z\u4e00-\u9fff]+", "", s)
+
+
+def _fingerprint(item: dict):
+    """条目指纹：优先 DOI，其次归一化标题；都空则不可判（不误删，保留）。"""
+    doi = (item.get("doi") or "").strip().lower().rstrip("/")
+    if doi:
+        return "doi:" + doi
+    title = _norm_title(item.get("title") or item.get("snippet") or "")
+    return "title:" + title if title else None
+
+
+def _history_fingerprints(root: str, exclude_stamp: str):
+    """读本次之前所有 data/*/harvest.json 的指纹（云端 checkout 含完整历史）。"""
+    import glob
+    seen = set()
+    for p in glob.glob(os.path.join(root, "data", "*", "harvest.json")):
+        if os.path.basename(os.path.dirname(p)) == exclude_stamp:
+            continue
+        try:
+            d = json.load(open(p, encoding="utf-8"))
+        except Exception:  # noqa: BLE001
+            continue
+        for rec in d.get("results", []):
+            for it in rec.get("items", []):
+                fp = _fingerprint(it)
+                if fp:
+                    seen.add(fp)
+    return seen
+
+
+def dedup_manifest(manifest: dict, root: str):
+    """两层去重：跨历史批次 + 本批次跨源。被去掉的留 dedup 审计，不静默丢。"""
+    history = _history_fingerprints(root, manifest["stamp"])  # 本次之前的所有批次
+    batch = set()                                             # 本批次已见（跨源）
+    removed_history, removed_within, samples = 0, 0, []
+    for rec in manifest["results"]:
+        kept = []
+        for it in rec.get("items", []):
+            fp = _fingerprint(it)
+            if fp is None:
+                kept.append(it)            # 不可判 → 保留，宁可重复不误删
+                continue
+            if fp in history:
+                removed_history += 1
+                bucket = "history"
+            elif fp in batch:
+                removed_within += 1
+                bucket = "within_batch"
+            else:
+                batch.add(fp)
+                kept.append(it)
+                continue
+            if len(samples) < 10:
+                samples.append({"title": (it.get("title") or "")[:80],
+                                "source": rec.get("source"), "why": bucket, "fp": fp[:60]})
+        rec["n"] = len(kept)
+        rec["items"] = kept
+    manifest["dedup"] = {"removed_history": removed_history,
+                          "removed_within_batch": removed_within,
+                          "history_pool_size": len(history),
+                          "rule": "DOI优先/否则归一化标题; 不可判保留; 去掉的留审计不静默丢",
+                          "samples": samples}
+    return manifest
 
 
 def load_topics():
@@ -174,10 +281,14 @@ def main():
                 manifest["errors"].append({"topic": topic, "source": src,
                                            "error": "%s: %s" % (type(e).__name__, str(e)[:160])})
                 _log("SKIP", src, topic, type(e).__name__)
+    dedup_manifest(manifest, root)
     path = os.path.join(out_dir, "harvest.json")
     with open(path, "w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=1)
-    _log("落盘", path, "| 结果 %d 条 | 跳过 %d 条" % (len(manifest["results"]), len(manifest["errors"])))
+    dd = manifest["dedup"]
+    _log("落盘", path, "| 结果 %d 条 | 跳过 %d 条 | 去重: 历史 %d / 本批 %d"
+         % (len(manifest["results"]), len(manifest["errors"]),
+            dd["removed_history"], dd["removed_within_batch"]))
     return 0
 
 

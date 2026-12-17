@@ -24,9 +24,15 @@
 | `arxiv` | 论文标题/摘要/作者 | arXiv Atom API |
 | `openalex` | 论文元数据/引用数/DOI | OpenAlex works API |
 | `wikipedia` | 词条标题/摘要 | Wikipedia search API |
+| `wikipedia_zh` | 中文词条标题/摘要 | 中文 Wikipedia search API |
+| `crossref` | 论文 DOI/标题/期刊/年份 | Crossref works API |
 | `gnews` | 新闻/资讯标题·链接·日期·来源 | **Google News RSS 搜索**（替代爬 Google 搜索页，无需 key、结构化） |
 
 单源失败会跳过并在产出的 `errors` 栏出声，不影响其它源。
+
+**自动去重**：云端产出前做两层去重——① 跨历史批次（这次和之前 `data/` 里已有的撞）② 本批次跨源
+（arxiv/openalex/gnews 撞同一条）。判据 DOI 优先、否则归一化标题；判不了的保留（宁可重复不误删）。
+去掉的条目留 `dedup` 审计栏，不静默丢。
 
 ## 三种用法
 

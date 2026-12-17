@@ -59,9 +59,11 @@ curl -X POST \
 
 | 想找什么 | 用哪个源 |
 |---|---|
-| 学术论文/综述 | `arxiv`、`openalex` |
-| 概念定义/百科 | `wikipedia` |
+| 学术论文/综述 | `arxiv`、`openalex`、`crossref`（DOI 全） |
+| 概念定义/百科 | `wikipedia`、`wikipedia_zh`（中文） |
 | 最新资讯/新闻/Google 结果 | `gnews`（Google News RSS） |
+
+产出已自动去重（跨历史批次 + 本批次跨源），顶层 `dedup` 栏可看去掉了多少、为什么。
 
 ## 纪律
 - 只读资料、只提交你确需共享的公开内容。
