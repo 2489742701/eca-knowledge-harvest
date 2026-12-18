@@ -1,11 +1,15 @@
 {
   "_说明": "采料主题词表 —— 想拉什么就改这里，或用 workflow_dispatch 的 topics 参数临时覆盖。拉到的是公开学术条目的元数据/摘要，不是全文；落到 data/<时间戳>/harvest.json。",
+  "_中文主题说明": "2026-12-18 加中文主题：研究链学习面 known_terms 是中文词，中文摘要能被 auto_seat.propose 抽成候选（已冒烟验证：引力波/知识图谱→归类候选）。英文源对中文查询多返 0 属正常，wikipedia_zh 为主要受益源。只加料不改判据，不自动晋升。",
   "topics": [
     "knowledge graph",
     "symbolic reasoning",
     "cognitive architecture",
     "emergent intelligence",
-    "analogical reasoning"
+    "analogical reasoning",
+    "引力波",
+    "知识图谱",
+    "榫卯"
   ],
   "sources": ["arxiv", "openalex", "crossref", "europepmc", "doaj", "wikipedia", "wikipedia_zh", "gnews"],
   "per_topic": 3
