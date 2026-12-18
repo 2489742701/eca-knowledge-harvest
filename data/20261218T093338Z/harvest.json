@@ -1,0 +1,1099 @@
+{
+ "stamp": "20261218T093338Z",
+ "topics": [
+  "knowledge graph",
+  "symbolic reasoning",
+  "cognitive architecture",
+  "emergent intelligence",
+  "analogical reasoning",
+  "引力波",
+  "知识图谱",
+  "榫卯"
+ ],
+ "sources": [
+  "arxiv",
+  "openalex",
+  "crossref",
+  "europepmc",
+  "doaj",
+  "wikipedia",
+  "wikipedia_zh",
+  "gnews"
+ ],
+ "results": [
+  {
+   "topic": "knowledge graph",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "doaj",
+   "n": 3,
+   "items": [
+    {
+     "title": "Decoding cross-cultural textbook networks: structural patterns, formation mechanisms, and predictive insights using a topology–cognition framework",
+     "doi": "10.1140/epjds/s13688-026-00664-z",
+     "journal": "EPJ Data Science",
+     "year": "2026",
+     "url": "https://doi.org/10.1140/epjds/s13688-026-00664-z"
+    },
+    {
+     "title": "Weapon equipment question answering system based on BERT and knowledge graph",
+     "doi": "10.3969/j.issn.1673-3819.2025.03.013",
+     "journal": "Zhihui kongzhi yu fangzhen",
+     "year": "2025",
+     "url": "https://www.zhkzyfz.cn/fileup/1673-3819/PDF/1748399551873-984903642.pdf"
+    },
+    {
+     "title": "Link Predictions with Bi-Level Routing Attention",
+     "doi": "10.3390/ai6070156",
+     "journal": "AI",
+     "year": "2025",
+     "url": "https://www.mdpi.com/2673-2688/6/7/156"
+    }
+   ]
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "wikipedia_zh",
+   "n": 1,
+   "items": [
+    {
+     "title": "零知识证明",
+     "snippet": "密码学中，零知識證明（英語：zero-knowledge proof）或零知識協議（zero-knowledge protocol）是一方（證明者）向另一方（檢驗者）證明某命題的方法，特點是過程中除「該命題為真」之事外，不泄露任何資訊。因此，可理解成「零洩密證明」。例如，欲向人證明自己擁有某情報，"
+    }
+   ]
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "gnews",
+   "n": 2,
+   "items": [
+    {
+     "title": "PANTOPIX and Graphwise Demonstrate How Connected Knowledge Simplifies Selection of Complex Products - HPCwire",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQk1ROGVSWEJ2S3dxblBqeEU2eWJnV2V0ekZOU0JZaU1kMVJ6RElMSWx4dTVuZm02dE4tNDdoRGtmazhIajU0RWhLZEdBRkk5YkNBOGtpQm9zMWVLMWJ4UERoSzZxMnVmbDBmS0JJczJPTGJPbEYxT0dGLU9sWnU4TVdKbFdJRjl3TXJzQlVtN1E2a2kyeTdlY1hCblJ2QVdxOFpGVTVpZGZ6YmVOR25mRkxKWlFjRGQyRlRldmlwWHRPaEhSdC15SWlvWm4zWnRzSG83SzdGRUs0NlVQWndrTEotVQ?oc=5",
+     "date": "Thu, 17 Dec 2026",
+     "source": "HPCwire"
+    },
+    {
+     "title": "Startup Spotlight: MSCare Combines AI and Knowledge Graphs to Accelerate Mesenchymal Stem Cell Research and Evidence Integration｜Institute for Biotechnology and Medicine Industry│IBMI - 全球醫療採購網",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGFKYV9KVGxSaWFlbU9TYXBnSmVEVFJqSTVWdU5idTZSY3VVTHRsWHJQclVfbmxlOWFzSGYtOTA2ZWg1dmJPMjlKSVVWSDFrM3kxcVBNOFVqU1pOSEJ3Q1lvOXlyNHctSndEMUtzTVA2N2xTUDFuZ3JGTTR6Z1RtWWJ4R3pvaENMNDg2eFh2UV9CVG8ySnFGS0pVWWtGRWhNcUV2V055d2xKSHBIbjFscjZzMUF5aHN1?oc=5",
+     "date": "Fri, 18 Dec 2026",
+     "source": "全球醫療採購網"
+    }
+   ]
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "arxiv",
+   "n": 3,
+   "items": [
+    {
+     "title": "ChaosBench-Logic: A Benchmark for Logical and Symbolic Reasoning on Chaotic Dynamical Systems",
+     "summary": "Large language models (LLMs) excel at natural language tasks but remain brittle in domains requiring precise logical and symbolic reasoning. Chaotic dynamical systems provide an especially demanding test because chaos is deterministic yet often misinterpreted as randomness or complexity. We introduce ChaosBench-Logic, a benchmark that evaluates LLM reasoning across 30 diverse dynamical systems using a unified first-order logic (FOL) ontology. Each system is annotated with truth assignments for 11 semantic predicates, and 621 questions are generated across seven reasoning categories, including ",
+     "authors": [
+      "Noel Thomas"
+     ],
+     "url": "http://arxiv.org/abs/2601.01982v2",
+     "published": "2026-01-05"
+    },
+    {
+     "title": "NormTab: Improving Symbolic Reasoning in LLMs Through Tabular Data Normalization",
+     "summary": "In recent years, Large Language Models (LLMs) have demonstrated remarkable capabilities in parsing textual data and generating code. However, their performance in tasks involving tabular data, especially those requiring symbolic reasoning, faces challenges due to the structural variance and inconsistency in table cell values often found in web tables. In this paper, we introduce NormTab, a novel framework aimed at enhancing the symbolic reasoning performance of LLMs by normalizing web tables. We study table normalization as a stand-alone, one-time preprocessing step using LLMs to support symbo",
+     "authors": [
+      "Md Mahadi Hasan Nahid",
+      "Davood Rafiei"
+     ],
+     "url": "http://arxiv.org/abs/2406.17961v2",
+     "published": "2024-06-25"
+    },
+    {
+     "title": "Efficient Symbolic Reasoning for Neural-Network Verification",
+     "summary": "The neural network has become an integral part of modern software systems. However, they still suffer from various problems, in particular, vulnerability to adversarial attacks. In this work, we present a novel program reasoning framework for neural-network verification, which we refer to as symbolic reasoning. The key components of our framework are the use of the symbolic domain and the quadratic relation. The symbolic domain has very flexible semantics, and the quadratic relation is quite expressive. They allow us to encode many verification problems for neural networks as quadratic program",
+     "authors": [
+      "Zi Wang",
+      "Somesh Jha",
+      " Krishnamurthy",
+      " Dvijotham"
+     ],
+     "url": "http://arxiv.org/abs/2303.13588v1",
+     "published": "2023-03-23"
+    }
+   ]
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "crossref",
+   "n": 3,
+   "items": [
+    {
+     "title": "Connectionist Intuitionistic Reasoning",
+     "doi": "10.1007/978-3-540-73246-4_7",
+     "year": null,
+     "journal": "Cognitive Technologies",
+     "type": "book-chapter",
+     "url": "https://doi.org/10.1007/978-3-540-73246-4_7"
+    },
+    {
+     "title": "Connectionist Temporal Reasoning",
+     "doi": "10.1007/978-3-540-73246-4_6",
+     "year": null,
+     "journal": "Cognitive Technologies",
+     "type": "book-chapter",
+     "url": "https://doi.org/10.1007/978-3-540-73246-4_6"
+    },
+    {
+     "title": "Neural-Symbolic Learning Systems",
+     "doi": "10.1007/978-3-540-73246-4_4",
+     "year": null,
+     "journal": "Cognitive Technologies",
+     "type": "book-chapter",
+     "url": "https://doi.org/10.1007/978-3-540-73246-4_4"
+    }
+   ]
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "doaj",
+   "n": 3,
+   "items": [
+    {
+     "title": "Cost-effective, open-source, automated apparatus for testing transitive inference in mice",
+     "doi": "10.1038/s41598-026-43430-x",
+     "journal": "Scientific Reports",
+     "year": "2026",
+     "url": "https://doi.org/10.1038/s41598-026-43430-x"
+    },
+    {
+     "title": "Evolution, Psychology, and a Conflict Theory of Culture",
+     "doi": "10.1177/147470490900700206",
+     "journal": "Evolutionary Psychology",
+     "year": "2009",
+     "url": "https://doi.org/10.1177/147470490900700206"
+    },
+    {
+     "title": "Arguments Whose Strength Depends on Continuous Variation",
+     "doi": "10.22329/il.v33i1.3610",
+     "journal": "Informal Logic",
+     "year": "2013",
+     "url": "https://ojs.uwindsor.ca/ojs/leddy/index.php/informal_logic/article/view/3610"
+    }
+   ]
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "arxiv",
+   "n": 3,
+   "items": [
+    {
+     "title": "WEBCA: Weakly-Electric-Fish Bioinspired Cognitive Architecture",
+     "summary": "Neuroethology has been an active field of study for more than a century now. Out of some of the most interesting species that has been studied so far, weakly electric fish is a fascinating one. It performs communication, echo-location and inter-species detection efficiently with an interesting configuration of sensors, neu-rons and a simple brain. In this paper we propose a cognitive architecture inspired by the way these fishes handle and process information. We believe that it is eas-ier to understand and mimic the neural architectures of a simpler species than that of human. Hence, the prop",
+     "authors": [
+      "Amit Kumar Mishra"
+     ],
+     "url": "http://arxiv.org/abs/1806.11401v1",
+     "published": "2018-06-29"
+    },
+    {
+     "title": "An Initial Description of Capabilities and Constraints for a Computational Auditory System (an Artificial Ear) for Cognitive Architectures",
+     "summary": "We present an initial set of factors, features, and constraints for developing a Computational Auditory System (CAS, aka less formally an artificial ear, AE) for use by cognitive architectures. We start to define a CAS and what tasks it should be able to perform. We then outline the features of a CAS for use by a cognitive architecture and factors that influence its performance. We conclude with an update on what has been created so far and insights on how to create and use a CAS in a cognitive architecture and include a set of functionalities for an artificial ear.",
+     "authors": [
+      "Frank E. Ritter",
+      "Mathieu Brener"
+     ],
+     "url": "http://arxiv.org/abs/2202.05332v1",
+     "published": "2022-02-10"
+    },
+    {
+     "title": "Design for a Darwinian Brain: Part 2. Cognitive Architecture",
+     "summary": "The accumulation of adaptations in an open-ended manner during lifetime learning is a holy grail in reinforcement learning, intrinsic motivation, artificial curiosity, and developmental robotics. We present a specification for a cognitive architecture that is capable of specifying an unlimited range of behaviors. We then give examples of how it can stochastically explore an interesting space of adjacent possible behaviors. There are two main novelties; the first is a proper definition of the fitness of self-generated games such that interesting games are expected to evolve. The second is a mod",
+     "authors": [
+      "Chrisantha Fernando",
+      "Vera Vasas"
+     ],
+     "url": "http://arxiv.org/abs/1303.7201v1",
+     "published": "2013-03-28"
+    }
+   ]
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "crossref",
+   "n": 3,
+   "items": [
+    {
+     "title": "Human Cognitive Architecture",
+     "doi": "10.1007/springerreference_302260",
+     "year": null,
+     "journal": "SpringerReference",
+     "type": "reference-entry",
+     "url": "https://doi.org/10.1007/springerreference_302260"
+    },
+    {
+     "title": "The CLARION Cognitive Architecture",
+     "doi": "10.1093/oxfordhb/9780199842193.013.11",
+     "year": 2015,
+     "journal": "Oxford Handbooks Online",
+     "type": "edited-book",
+     "url": "https://doi.org/10.1093/oxfordhb/9780199842193.013.11"
+    },
+    {
+     "title": "Cognitive Radio Architecture",
+     "doi": "10.1002/0471773735.ch5",
+     "year": 2005,
+     "journal": "Cognitive Radio Architecture",
+     "type": "other",
+     "url": "https://doi.org/10.1002/0471773735.ch5"
+    }
+   ]
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "doaj",
+   "n": 1,
+   "items": [
+    {
+     "title": "Memristor Synapse—A Device-Level Critical Review",
+     "doi": "10.3390/nano16030179",
+     "journal": "Nanomaterials",
+     "year": "2026",
+     "url": "https://www.mdpi.com/2079-4991/16/3/179"
+    }
+   ]
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "arxiv",
+   "n": 3,
+   "items": [
+    {
+     "title": "Massive Twinning to Enhance Emergent Intelligence",
+     "summary": "As a complement to conventional AI solutions, emergent intelligence (EI) exhibits competitiveness in 6G IIoT scenario for its various outstanding features including robustness, protection to privacy, and scalability. However, despite the low computational complexity, EI is challenged by its high demand of data traffic in massive deployment. We propose to leverage massive twinning, which 6G is envisaged to support, to reduce the data traffic in EI and therewith enhance its performance.",
+     "authors": [
+      "Siyu Yuan",
+      "Bin Han",
+      "Dennis Krummacker",
+      "Hans D. Schotten"
+     ],
+     "url": "http://arxiv.org/abs/2204.09316v2",
+     "published": "2022-04-20"
+    },
+    {
+     "title": "A Limit Theory of Foundation Models: A Mathematical Approach to Understanding Emergent Intelligence and Scaling Laws",
+     "summary": "Emergent intelligence have played a major role in the modern AI development. While existing studies primarily rely on empirical observations to characterize this phenomenon, a rigorous theoretical framework remains underexplored. This study attempts to develop a mathematical approach to formalize emergent intelligence from the perspective of limit theory. Specifically, we introduce a performance function E(N, P, K), dependent on data size N, model size P and training steps K, to quantify intelligence behavior. We posit that intelligence emerges as a transition from finite to effectively infini",
+     "authors": [
+      "Jun Shu",
+      "Junxiong Jia",
+      "Deyu Meng",
+      "Zongben Xu"
+     ],
+     "url": "http://arxiv.org/abs/2604.24037v4",
+     "published": "2026-04-27"
+    },
+    {
+     "title": "EINCASM: Emergent Intelligence in Neural Cellular Automaton Slime Molds",
+     "summary": "This paper presents EINCASM, a prototype system employing a novel framework for studying emergent intelligence in organisms resembling slime molds. EINCASM evolves neural cellular automata with NEAT to maximize cell growth constrained by nutrient and energy costs. These organisms capitalize physically simulated fluid to transport nutrients and chemical-like signals to orchestrate growth and adaptation to complex, changing environments. Our framework builds the foundation for studying how the presence of puzzles, physics, communication, competition and dynamic open-ended environments contribute",
+     "authors": [
+      "Aidan Barbieux",
+      "Rodrigo Canaan"
+     ],
+     "url": "http://arxiv.org/abs/2305.13425v1",
+     "published": "2023-05-22"
+    }
+   ]
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "crossref",
+   "n": 3,
+   "items": [
+    {
+     "title": "Emergent Properties and Swarm Intelligence",
+     "doi": "10.1201/9780429027598-4",
+     "year": 2019,
+     "journal": "AI and SWARM",
+     "type": "book-chapter",
+     "url": "https://doi.org/10.1201/9780429027598-4"
+    },
+    {
+     "title": "Emergent Intelligence: A Novel Computational Intelligence Technique to Solve Problems",
+     "doi": "10.5220/0007244100930102",
+     "year": 2019,
+     "journal": "Proceedings of the 11th International Conference on Agents and Artificial Intelligence",
+     "type": "proceedings-article",
+     "url": "https://doi.org/10.5220/0007244100930102"
+    },
+    {
+     "title": "Navigational Information as Emergent Intelligence of Spontaneously Structuring Web Space",
+     "doi": "10.1007/978-3-540-71075-2_5",
+     "year": 2007,
+     "journal": "Studies in Computational Intelligence",
+     "type": "book-chapter",
+     "url": "https://doi.org/10.1007/978-3-540-71075-2_5"
+    }
+   ]
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "doaj",
+   "n": 3,
+   "items": [
+    {
+     "title": "Psychological impacts of AI-induced job displacement among Indian IT professionals: a Delphi-validated thematic analysis",
+     "doi": "10.1080/17482631.2025.2556445",
+     "journal": "International Journal of Qualitative Studies on Health & Well-Being",
+     "year": "2025",
+     "url": "http://dx.doi.org/10.1080/17482631.2025.2556445"
+    },
+    {
+     "title": "A case for “killer robots”: why in the long run martial AI may be good for peace",
+     "doi": "10.1108/JEET-01-2023-0003",
+     "journal": "Journal of Ethics in Entrepreneurship and Technology",
+     "year": "2023",
+     "url": "https://www.emerald.com/insight/content/doi/10.1108/JEET-01-2023-0003/full/pdf"
+    },
+    {
+     "title": "A call for an interdisciplinary ethical foundation for GenAI governance in higher education",
+     "doi": "10.1007/s44163-026-01999-2",
+     "journal": "Discover Artificial Intelligence",
+     "year": "2026",
+     "url": "https://doi.org/10.1007/s44163-026-01999-2"
+    }
+   ]
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "arxiv",
+   "n": 3,
+   "items": [
+    {
+     "title": "LLMs as Models for Analogical Reasoning",
+     "summary": "Analogical reasoning -- the capacity to identify and map structural relationships between different domains -- is fundamental to human cognition and learning. Recent studies have shown that large language models (LLMs) can sometimes match humans in analogical reasoning tasks, opening the possibility that analogical reasoning might emerge from domain-general processes. However, it is still debated whether these emergent capacities are largely superficial and limited to simple relations seen during training or whether they encompass the flexible representational and mapping capabilities which ar",
+     "authors": [
+      "Sam Musker",
+      "Alex Duchnowski",
+      "Raphaël Millière",
+      "Ellie Pavlick"
+     ],
+     "url": "http://arxiv.org/abs/2406.13803v3",
+     "published": "2024-06-19"
+    },
+    {
+     "title": "Response: Emergent analogical reasoning in large language models",
+     "summary": "In their recent Nature Human Behaviour paper, \"Emergent analogical reasoning in large language models,\" (Webb, Holyoak, and Lu, 2023) the authors argue that \"large language models such as GPT-3 have acquired an emergent ability to find zero-shot solutions to a broad range of analogy problems.\" In this response, we provide counterexamples of the letter string analogies. In our tests, GPT-3 fails to solve simplest variations of the original tasks, whereas human performance remains consistently high across all modified versions. Zero-shot reasoning is an extraordinary claim that requires extraord",
+     "authors": [
+      "Damian Hodel",
+      "Jevin West"
+     ],
+     "url": "http://arxiv.org/abs/2308.16118v2",
+     "published": "2023-08-30"
+    },
+    {
+     "title": "Emergent Analogical Reasoning in Transformers",
+     "summary": "Analogy is a central faculty of human intelligence, enabling abstract patterns discovered in one domain to be applied to another. Despite its central role in cognition, the mechanisms by which Transformers acquire and implement analogical reasoning remain poorly understood. In this work, inspired by the notion of functors in category theory, we formalize analogical reasoning as the inference of correspondences between entities across categories. Based on this formulation, we introduce synthetic tasks that evaluate the emergence of analogical reasoning under controlled settings. We find that th",
+     "authors": [
+      "Gouki Minegishi",
+      "Jingyuan Feng",
+      "Hiroki Furuta",
+      "Takeshi Kojima",
+      "Yusuke Iwasawa"
+     ],
+     "url": "http://arxiv.org/abs/2602.01992v5",
+     "published": "2026-02-02"
+    }
+   ]
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "crossref",
+   "n": 3,
+   "items": [
+    {
+     "title": "Analogical reasoning",
+     "doi": "10.1017/cbo9780511529863.010",
+     "year": 1989,
+     "journal": "Similarity and Analogical Reasoning",
+     "type": "book-chapter",
+     "url": "https://doi.org/10.1017/cbo9780511529863.010"
+    },
+    {
+     "title": "Commentary: Analogical Reasoning and Mathematical Development",
+     "doi": "10.4324/9781410610706-15",
+     "year": 2004,
+     "journal": "Mathematical and Analogical Reasoning of Young Learners",
+     "type": "book-chapter",
+     "url": "https://doi.org/10.4324/9781410610706-15"
+    },
+    {
+     "title": "Mathematical and Analogical Reasoning in Early Childhood",
+     "doi": "10.4324/9781410610706-8",
+     "year": 2004,
+     "journal": "Mathematical and Analogical Reasoning of Young Learners",
+     "type": "book-chapter",
+     "url": "https://doi.org/10.4324/9781410610706-8"
+    }
+   ]
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "doaj",
+   "n": 3,
+   "items": [
+    {
+     "title": "Logical Reasoning Based on Residual Attention Multi-scale Relation Network",
+     "doi": "10.19678/j.issn.1000-3428.0064591",
+     "journal": "Jisuanji gongcheng",
+     "year": "2023",
+     "url": "https://www.ecice06.com/fileup/1000-3428/PDF/64591.pdf"
+    },
+    {
+     "title": "The Development of Relational Reasoning in South Korean Elementary and Middle-School Students: A Cross-Sectional Investigation",
+     "doi": "10.3389/fpsyg.2021.630609",
+     "journal": "Frontiers in Psychology",
+     "year": "2021",
+     "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.630609/full"
+    },
+    {
+     "title": "Category Assignment Theory on Analogical Thinking: a Challenge to Structure Mapping Theory",
+     "doi": "10.46553/RPSI.18.36.2022.p7-26",
+     "journal": "Revista de Psicología",
+     "year": "2022",
+     "url": "https://erevistas.uca.edu.ar/index.php/RPSI/article/view/4236"
+    }
+   ]
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "gnews",
+   "n": 1,
+   "items": [
+    {
+     "title": "Emergent analogical reasoning in large language models - Nature",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14SWFiNUgtWHJLaHZlVU5zbWVYQ25uR1RJYVRoU0xFeG5BMHZYeFBxOGJFbkVYdW9PU29YRThBUTVQMVdrVFo2VTlKa1lwTlIyeVAzamF4TjlpaFQ2RmVR?oc=5",
+     "date": "Mon, 31 Jul 2023",
+     "source": "Nature"
+    }
+   ]
+  },
+  {
+   "topic": "引力波",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "openalex",
+   "n": 3,
+   "items": [
+    {
+     "title": "引力波,美妙的“天琴”",
+     "year": 2015,
+     "cited_by_count": 0,
+     "doi": null,
+     "url": "https://openalex.org/W2613899908",
+     "type": "article"
+    },
+    {
+     "title": "人类“听到”了引力波",
+     "year": 2016,
+     "cited_by_count": 0,
+     "doi": null,
+     "url": "https://openalex.org/W2500133499",
+     "type": "article"
+    },
+    {
+     "title": "探测引力波!：日本正在建造的大型引力波望远镜“神乐”",
+     "year": 2012,
+     "cited_by_count": 0,
+     "doi": null,
+     "url": "https://openalex.org/W2289961527",
+     "type": "article"
+    }
+   ]
+  },
+  {
+   "topic": "引力波",
+   "source": "crossref",
+   "n": 3,
+   "items": [
+    {
+     "title": "中心对称静引力场背景下的孤立波式引力波解",
+     "doi": "10.1360/csb1988-33-8-575",
+     "year": 1988,
+     "journal": "Chinese Science Bulletin",
+     "type": "journal-article",
+     "url": "https://doi.org/10.1360/csb1988-33-8-575"
+    },
+    {
+     "title": "Gravity, Gravitational Fields, and Gravitons—Inference about the Frequency of Gravitational Energy Waves",
+     "doi": "10.12677/aas.2022.101001",
+     "year": 2022,
+     "journal": "Astronomy  and  Astrophysics",
+     "type": "journal-article",
+     "url": "https://doi.org/10.12677/aas.2022.101001"
+    },
+    {
+     "title": "对-谐条件下不存在引力辐射和引力波的研究",
+     "doi": "10.7498/aps.49.194",
+     "year": 2000,
+     "journal": "Acta Physica Sinica",
+     "type": "journal-article",
+     "url": "https://doi.org/10.7498/aps.49.194"
+    }
+   ]
+  },
+  {
+   "topic": "引力波",
+   "source": "doaj",
+   "n": 3,
+   "items": [
+    {
+     "title": "考虑谐波谐振和电压稳定的海上风电场无功优化配置方法",
+     "doi": "10.19705/j.cnki.issn2096-5125.2023.06.005",
+     "journal": "全球能源互联网",
+     "year": "2023",
+     "url": "https://journal.geidco.org.cn/cn/upload/files/2023/6/05-考虑谐波谐振和电压稳定的海上风电场无功优化配置方法.pdf"
+    },
+    {
+     "title": "工频叠加操作冲击电压下预制式电缆终端破坏机理研究",
+     "doi": null,
+     "journal": "Dianci bileiqi",
+     "year": "2024",
+     "url": "http://www.dcblq.com/thesisDetails#10.16188/j.isa.1003-8337.2024.05.016"
+    },
+    {
+     "title": "含板状根边坡入渗特征与失稳机理的降雨离心模型",
+     "doi": null,
+     "journal": "Shuitu Baochi Xuebao",
+     "year": "2026",
+     "url": "http://www.stbcxb.com.cn/zh/article/doi/10.13870/j.cnki.stbcxb.2026.03.004/"
+    }
+   ]
+  },
+  {
+   "topic": "引力波",
+   "source": "wikipedia",
+   "n": 3,
+   "items": [
+    {
+     "title": "Tianyan (satellite)",
+     "snippet": "on 29 November 2023. Brown, Li (31 March 2023). &quot;&quot;天琴一号&quot;上天，我国始建长达51万公里的&quot;太空引力波天文台&quot;&quot; [&quot;Tianqin-1&quot; went into space, and my country began to build a 510,000-kilometer-long"
+    },
+    {
+     "title": "Taiji program",
+     "snippet": "numeric names: authors list (link) 科技日报 (September 24, 2019). &quot;&quot;太极一号&quot;：我国空间引力波探测迈出第一步&quot;. China National Space Administration. Retrieved 2022-03-15. The Taiji"
+    },
+    {
+     "title": "Gravitational Wave High-energy Electromagnetic Counterpart All-sky Monitor",
+     "snippet": "High-energy Electromagnetic Counterpart All-sky Monitor (GECAM) (Chinese: 引力波暴高能电磁对应体全天监测器) is a space observatory composed of a constellation of two X-ray"
+    }
+   ]
+  },
+  {
+   "topic": "引力波",
+   "source": "wikipedia_zh",
+   "n": 3,
+   "items": [
+    {
+     "title": "引力波",
+     "snippet": "在廣義相對論裡，重力波是時空的漣漪。當投擲石頭到池塘裡時，會在池塘表面產生漣漪，從石頭入水的位置向外傳播。當帶質量物體呈加速度運動時，也會在時空產生漣漪，從該物體位置向外傳播，這种時空的漣漪就是重力波。由於廣義相對論限制了引力相互作用的傳播速度為光速，因此兩個宇宙物體間萬有引力的感應會產生重力波"
+    },
+    {
+     "title": "GW150914",
+     "snippet": "GW150914是由激光干涉引力波天文台（LIGO）于2015年9月14日探测到的引力波现象，是人类首次直接探测到的引力波。相关探测结果由LIGO、處女座干涉儀研究团队于2016年2月11日共同宣布。这束产生于双黑洞的引力波信号与广义相对论中对双黑洞旋近、併合以及併合后的黑洞会发生衰荡（英語：rin"
+    },
+    {
+     "title": "引力波探测器",
+     "snippet": "引力波探测器（英語：Gravitational-wave observatory）是引力波天文学中用于探测引力波的装置。重力波是加速中的質量在時空中所產生的漣漪。阿爾伯特·愛因斯坦在1916年首次提出引力波的概念。通過探測重力波，可以對廣義相對論進行實驗驗證。常用的探測器有棒状探测器和激光干涉儀等，"
+    }
+   ]
+  },
+  {
+   "topic": "引力波",
+   "source": "gnews",
+   "n": 3,
+   "items": [
+    {
+     "title": "Do gravitational waves show evidence of wave-particle duality? - Big Think",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSjltM0FFeUw4a2I5SWs2RlFibHRaQTh4aVNYMjFkb2RRaWx0VTExMENCWjJHeVdrSGNKRnV6X2xkRFh3T1J5bi1IVVNZUlhNOUlkalpZOXRCei1VZHRLQmw0bnM2YnJhNUliTDJOVjFtc2NxOXpCQ3BIa0NPRUdrZTc5UjQxLTAtV0E?oc=5",
+     "date": "Thu, 17 Sep 2026",
+     "source": "Big Think"
+    },
+    {
+     "title": "How gravitational waves could solve some of the Universe’s deepest mysteries - Nature",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZTkZZVjBQbEQxYXZMM2JvRkNpbG44Vk51UzN4eUYtT3A1aVE4UTVocFBxNHVjajZkV2tJaUgzeUFIODV0R1RKYVZKR1ZDS1lnSmtxajNCdWJ6RkVLWXJj?oc=5",
+     "date": "Wed, 11 Apr 2018",
+     "source": "Nature"
+    },
+    {
+     "title": "Explainer: What are gravitational waves? - Science News Explores",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xaTVCd2g4aHVTRnEtYnh1eW1DY1dSY2dkWnV6ZVFwQ19XSHg3Yk9QNl9FM0I5U0VFbFhrM0FnQ2VFS3RUR3NmZ21GeVkzUzZ0bFFZV2ZQT3dIbW5Kc256cS1MZWxXcnlnTFhlVXlNTmEteVBDRkI1VndocG4xQQ?oc=5",
+     "date": "Thu, 11 Feb 2016",
+     "source": "Science News Explores"
+    }
+   ]
+  },
+  {
+   "topic": "知识图谱",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "crossref",
+   "n": 3,
+   "items": [
+    {
+     "title": "课程思政知识图谱的双维比较研究",
+     "doi": "10.65285/jyllyj.v2i2.013",
+     "year": null,
+     "journal": null,
+     "type": "dissertation",
+     "url": "https://doi.org/10.65285/jyllyj.v2i2.013"
+    },
+    {
+     "title": "知识图谱在环境标准服务中的应用研究",
+     "doi": "10.55800/envirarxiv273",
+     "year": 2022,
+     "journal": null,
+     "type": "report",
+     "url": "https://doi.org/10.55800/envirarxiv273"
+    },
+    {
+     "title": "智能时代的红树林知识服务展望: 从植物图谱到知识图谱",
+     "doi": "10.1360/sste-2024-0022",
+     "year": 2024,
+     "journal": "SCIENTIA SINICA Terrae",
+     "type": "journal-article",
+     "url": "https://doi.org/10.1360/sste-2024-0022"
+    }
+   ]
+  },
+  {
+   "topic": "知识图谱",
+   "source": "doaj",
+   "n": 3,
+   "items": [
+    {
+     "title": "TM影像中大棚菜地信息提取技术研究",
+     "doi": null,
+     "journal": "Shuitu Baochi Xuebao",
+     "year": "2004",
+     "url": "http://www.stbcxb.com.cn/thesisDetails?columnId=76904807&Fpath=home&index=0"
+    },
+    {
+     "title": "专题：群体智能",
+     "doi": "10.11959/j.issn.2096-6652.202206-1",
+     "journal": "智能科学与技术学报",
+     "year": "2022",
+     "url": "http://www.infocomm-journal.com/znkx/CN/abstract/abstract172255.shtml"
+    },
+    {
+     "title": "An evidence mapping analysis of randomized controlled trials of Traditional Chinese Medicine nursing technology intervention for primary liver cancer (原发性肝癌中医护理技术干预的随机对照试验证据图谱分析)",
+     "doi": "10.55111/j.issn2709-1961.20260301001",
+     "journal": "中西医结合护理",
+     "year": "2026",
+     "url": "http://www.zxyjhhl.hk/thesisDetails#10.55111/j.issn2709-1961.20260301001"
+    }
+   ]
+  },
+  {
+   "topic": "知识图谱",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "gnews",
+   "n": 1,
+   "items": [
+    {
+     "title": "Digging deeper into the E-E-A-T Knowledge Graph 2023 update - Search Engine Land",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYUpRXzhTQWp2ZDJmV0FzTVh2UmdtdV9DYkwzbG9SUlMtTjN5SE5EdHhBVVFmYXVWZ0FGZXBheF9xeE9mb0FzeW9lVlVqRDM5RXZHUURDWkNKM29XNEgtNDhjSlh3Tm9CdEVvVXFpMHBnS1BlMGRtTVZWanJUMWhaRmFEYm9RMFVBWUhB?oc=5",
+     "date": "Mon, 30 Oct 2023",
+     "source": "Search Engine Land"
+    }
+   ]
+  },
+  {
+   "topic": "榫卯",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "openalex",
+   "n": 3,
+   "items": [
+    {
+     "title": "“榫卯”与“本原”",
+     "year": 1997,
+     "cited_by_count": 0,
+     "doi": null,
+     "url": "https://openalex.org/W949855077",
+     "type": "article"
+    },
+    {
+     "title": "陈宝光：厮守“榫卯”",
+     "year": 2014,
+     "cited_by_count": 0,
+     "doi": null,
+     "url": "https://openalex.org/W1238299690",
+     "type": "article"
+    },
+    {
+     "title": "榫卯“织”“平安”",
+     "year": 2016,
+     "cited_by_count": 0,
+     "doi": null,
+     "url": "https://openalex.org/W2608988210",
+     "type": "article"
+    }
+   ]
+  },
+  {
+   "topic": "榫卯",
+   "source": "crossref",
+   "n": 3,
+   "items": [
+    {
+     "title": "“榫卯焕新庄”\n—— 榫卯结构模型在农房改建领域的实践与应用",
+     "doi": "10.61369/etr.8555",
+     "year": 2024,
+     "journal": "Educational Theory and Research",
+     "type": "journal-article",
+     "url": "https://doi.org/10.61369/etr.8555"
+    },
+    {
+     "title": "The Mortise and Tenon (榫卯加工)",
+     "doi": "10.1007/978-981-99-5009-6_10332",
+     "year": 2025,
+     "journal": "Contextual Dictionary of Chinese Cultural Knowledge",
+     "type": "book-chapter",
+     "url": "https://doi.org/10.1007/978-981-99-5009-6_10332"
+    },
+    {
+     "title": "大木作榫卯结构施工技术",
+     "doi": "10.33142/ec.v2i4.259",
+     "year": 2019,
+     "journal": "工程建设",
+     "type": "journal-article",
+     "url": "https://doi.org/10.33142/ec.v2i4.259"
+    }
+   ]
+  },
+  {
+   "topic": "榫卯",
+   "source": "doaj",
+   "n": 1,
+   "items": [
+    {
+     "title": "Aseismic Strengthening Methods on Chinese Ancient Tenon-mortise Joint by Shaking Table Tests",
+     "doi": null,
+     "journal": "工程科学与技术",
+     "year": "2011",
+     "url": "http://jsuese.scu.edu.cn/thesisDetails?columnId=44672535&Fpath=home&index=0"
+    }
+   ]
+  },
+  {
+   "topic": "榫卯",
+   "source": "wikipedia",
+   "n": 3,
+   "items": [
+    {
+     "title": "Haval (marque)",
+     "snippet": "Chinese (China)). 2019-11-21. Retrieved 2023-12-15. 数英网. &quot;哈弗汽车推出全新品牌Logo，灵感源自中国榫卯&quot;. 数英. Retrieved 2025-04-26. &quot;Haval&#039;s general manager promoted to CEO of GWM&#039;s"
+    },
+    {
+     "title": "Chinese art",
+     "snippet": "literati culture. Construction relies on complex mortise-and-tenon joinery (榫卯結構), with dozens of distinct joint types developed over centuries. This interlocking"
+    },
+    {
+     "title": "CJK Unified Ideographs (Unicode block)",
+     "snippet": "榍 榎 榏 U+699x 榐 榑 榒 榓 榔 榕 榖 榗 榘 榙 榚 榛 榜 榝 榞 榟 U+69Ax 榠 榡 榢 榣 榤 榥 榦 榧 榨 榩 榪 榫 榬 榭 榮 榯 U+69Bx 榰 榱 榲 榳 榴 榵 榶 榷 榸 榹 榺 榻 榼 榽 榾 榿 U+69Cx 槀 槁 槂 槃 槄 槅 槆 槇 槈 槉"
+    }
+   ]
+  },
+  {
+   "topic": "榫卯",
+   "source": "wikipedia_zh",
+   "n": 3,
+   "items": [
+    {
+     "title": "榫卯",
+     "snippet": "榫卯結構了（如古埃及），只是技術用途各異。 榫卯按其位置或做法的不同有許多類型，可分為以下幾類： 槽口榫 企口榫 燕尾榫 穿帶榫 札榫 圓香幾攢邊打槽 厚板出透榫及榫舌拍抹頭 攢邊打槽裝板 ……。 格肩榫 雙榫 雙夾榫 勾掛榫 楔釘榫 半榫 通榫 鍋榫 挖煙袋鍋榫 圓柱丁字結合榫 抄手榫 方材丁字結合（榫卯大進小出）"
+    },
+    {
+     "title": "吳越文化",
+     "snippet": "浙菜 吳越文化在建築方面的特色，可追溯到河姆渡木結構房屋。其榫卯件加工得相當規整，且在房屋上不同的部位用不同的榫卯；出土的木構殘件有數千件之多，大致可分為柱頭與柱腳榫卯、平身柱與梁枋交接榫卯、轉角柱榫卯、欄杆榫卯、帶梢釘的榫卯（用於受拉杆件）與企口板（用於地板）之類，據研究，它們是幹欄式房屋"
+    },
+    {
+     "title": "木桥",
+     "snippet": "木桥是一种以木料或木材为主要材料的桥梁。在古代，人們就已就發明了木桥。在钢铁和混凝土出現之前，木桥和砖桥以及石桥一道是當時的主要的桥梁类型。 韩晓峰，（德）马里奥·林克（Mario Rinke），曹婷，董竞瑶著,基于传统木构技艺的空间·建具·榫卯,东南大学出版社,2021.12,45页.  缺少或|url=为空 (帮助)"
+    }
+   ]
+  },
+  {
+   "topic": "榫卯",
+   "source": "gnews",
+   "n": 3,
+   "items": [
+    {
+     "title": "Meet the Beijing Kid Who is Rewiring Nike’s Air Max - RADII",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZGM3dk9VaDBxdEN3RUdETEkzQVNQcVBrZ0ZUa0J4S0lveWxwWHJoZTBpVjFKV1dKSHEwYXlSa3dVOE05V1JFZk5wUksybDVTRGdkNWd4NmtyR2ZGaVd5VzVqVVdZdTBOMnhaTEd3QkJZZ0JCbS1jcEhmSVE1Q2I3UA?oc=5",
+     "date": "Mon, 05 Oct 2026",
+     "source": "RADII"
+    },
+    {
+     "title": "China’s Rare Woods: Bearers of Beauty, Toil, and the Supernatural - The World of Chinese",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdmZsRWNZRFR3WDNtam02X3JsV2RKZ3hkcWVOSVZOZURQZXEyN3RBY3JWekFwTDkyTW5MWGsyNTdDZDlSVkhCbVZDYjRpcG5YUmdySFhBSWYyOWFRblRvTDJsaUh1cXU1MWZLRGZYWUg1blQ1ekxlRThKVm1ianJ6d0FCYUpwNUV6SjdDbWZVa19BenFaOFprX2VzRjYtTUNoV0F4VEJ0bw?oc=5",
+     "date": "Tue, 24 Jun 2025",
+     "source": "The World of Chinese"
+    },
+    {
+     "title": "Small but smart craft inspires new sleek designs| Until Nov. 10_What’s On-Shenzhen Government Online - 深圳政府在线",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zUXFtZDlxb3BCSzhPZzFrQjhyZ2VOb3VQOERGNVZpWGpmOVlRZkdnVFN6YTRSYmtSTlJuNkdaa0pydXBhQWkxamlDV2NhclB1a3g3V0JaeW9Zam9vUFMtWFJqSlNnR2VTSWhEMi1xT1BRSl9PaXlhb3B3dVA?oc=5",
+     "date": "Fri, 16 Aug 2019",
+     "source": "深圳政府在线"
+    }
+   ]
+  }
+ ],
+ "errors": [
+  {
+   "topic": "knowledge graph",
+   "source": "europepmc",
+   "error": "HTTPError: HTTP Error 503: "
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "europepmc",
+   "error": "HTTPError: HTTP Error 503: "
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "europepmc",
+   "error": "HTTPError: HTTP Error 503: "
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "europepmc",
+   "error": "HTTPError: HTTP Error 503: "
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "europepmc",
+   "error": "HTTPError: HTTP Error 503: "
+  },
+  {
+   "topic": "引力波",
+   "source": "europepmc",
+   "error": "HTTPError: HTTP Error 503: "
+  },
+  {
+   "topic": "知识图谱",
+   "source": "europepmc",
+   "error": "HTTPError: HTTP Error 503: "
+  },
+  {
+   "topic": "榫卯",
+   "source": "europepmc",
+   "error": "HTTPError: HTTP Error 503: "
+  }
+ ],
+ "dedup": {
+  "removed_history": 74,
+  "removed_within_batch": 2,
+  "history_pool_size": 161,
+  "rule": "DOI优先/否则归一化标题; 不可判保留; 去掉的留审计不静默丢",
+  "samples": [
+   {
+    "title": "AI Agent-Driven Framework for Automated Product Knowledge Graph Construction in ",
+    "source": "arxiv",
+    "why": "history",
+    "fp": "title:aiagentdrivenframeworkforautomatedproductknowledgegrap"
+   },
+   {
+    "title": "A Multi-Agent System for Semantic Mapping of Relational Data to Knowledge Graphs",
+    "source": "arxiv",
+    "why": "history",
+    "fp": "title:amultiagentsystemforsemanticmappingofrelationaldatatok"
+   },
+   {
+    "title": "Tax Knowledge Graph for a Smarter and More Personalized TurboTax",
+    "source": "arxiv",
+    "why": "history",
+    "fp": "title:taxknowledgegraphforasmarterandmorepersonalizedturbota"
+   },
+   {
+    "title": "Knowledge Graphs",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.1145/3447772"
+   },
+   {
+    "title": "Knowledge Graphs",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.2200/s01125ed1v01y202109dsk022"
+   },
+   {
+    "title": "Knowledge Graphs: Opportunities and Challenges",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.1007/s10462-023-10465-9"
+   },
+   {
+    "title": "Some Meta-Graph Structures: Mixed Graph, DiHyperGraph, Knowledge Graph, Intersec",
+    "source": "crossref",
+    "why": "history",
+    "fp": "doi:10.26434/chemrxiv-2025-9pxz7"
+   },
+   {
+    "title": "VKG2AG : Generating Automated Knowledge-Enriched Attack Graph (AG) from Vulnerab",
+    "source": "crossref",
+    "why": "history",
+    "fp": "doi:10.5220/0013526700003979"
+   },
+   {
+    "title": "XR4DRAMA Knowledge Graph: A Knowledge Graph for Media Planning",
+    "source": "crossref",
+    "why": "history",
+    "fp": "doi:10.5220/0011621600003393"
+   },
+   {
+    "title": "Knowledge graph",
+    "source": "wikipedia",
+    "why": "history",
+    "fp": "title:knowledgegraph"
+   }
+  ]
+ }
+}
