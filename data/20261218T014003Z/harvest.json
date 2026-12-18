@@ -1,0 +1,807 @@
+{
+ "stamp": "20261218T014003Z",
+ "topics": [
+  "cognitive architecture",
+  "symbolic reasoning",
+  "analogical reasoning",
+  "causal inference",
+  "emergent intelligence",
+  "knowledge graph",
+  "neuro-symbolic",
+  "知识图谱",
+  "因果推断"
+ ],
+ "sources": [
+  "arxiv",
+  "openalex",
+  "wikipedia",
+  "wikipedia_zh",
+  "gnews"
+ ],
+ "results": [
+  {
+   "topic": "cognitive architecture",
+   "source": "openalex",
+   "n": 3,
+   "items": [
+    {
+     "title": "Cognitive Architecture and Instructional Design",
+     "year": 1998,
+     "cited_by_count": 8489,
+     "doi": "https://doi.org/10.1023/a:1022193728205",
+     "url": "https://openalex.org/W2096036274",
+     "type": "article"
+    },
+    {
+     "title": "Desiderata for cognitive architectures",
+     "year": 2004,
+     "cited_by_count": 227,
+     "doi": "https://doi.org/10.1080/0951508042000286721",
+     "url": "https://openalex.org/W2084611707",
+     "type": "article"
+    },
+    {
+     "title": "Brain Networks and Cognitive Architectures",
+     "year": 2015,
+     "cited_by_count": 636,
+     "doi": "https://doi.org/10.1016/j.neuron.2015.09.027",
+     "url": "https://openalex.org/W1940423692",
+     "type": "review"
+    }
+   ]
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "wikipedia",
+   "n": 3,
+   "items": [
+    {
+     "title": "Cognitive architecture",
+     "snippet": "A cognitive architecture is both a theory about the structure of the human mind and a computational instantiation of such a theory used in the fields of"
+    },
+    {
+     "title": "Soar (cognitive architecture)",
+     "snippet": "Soar is a cognitive architecture, originally created by John Laird, Allen Newell, and Paul Rosenbloom at Carnegie Mellon University. The goal of the Soar"
+    },
+    {
+     "title": "LIDA (cognitive architecture)",
+     "snippet": "The LIDA (Learning Intelligent Decision Agent) cognitive architecture, previously Learning Intelligent Distribution Agent for its origins in IDA, attempts"
+    }
+   ]
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "wikipedia_zh",
+   "n": 3,
+   "items": [
+    {
+     "title": "约翰·罗伯特·安德森",
+     "snippet": "Robert Anderson，1947年8月27日—），出生于加拿大温哥华，卡内基梅隆大学的心理学和计算机科学教授，以其认知架构（cognitive architecture）ACT-R(Anderson, 1983)广为人知。他发表过许多认知心理学的论文，担任认知科学学会会长，并获得许多科学奖项。他是美国国家科学院院士。"
+    },
+    {
+     "title": "認知偏誤",
+     "snippet": "認知偏誤（英語：Cognitive bias），或作認知偏差、認知偏見等，是一種在判斷中偏離規範或理性的系統模式。人們會根據對輸入的感知創造各自的「主觀現實」，個體的行為可能會被自己建構的現實支配，因此認知偏差可能導致知覺扭曲、不準確的判斷或廣義上的非理性。"
+    },
+    {
+     "title": "認知負荷",
+     "snippet": "Sweller, John; Van Merriënboer, Jeroen J. G.; Paas, Fred. Cognitive Architecture and Instructional Design: 20 Years Later. Educational Psychology"
+    }
+   ]
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "gnews",
+   "n": 3,
+   "items": [
+    {
+     "title": "Idealized Cognitive Maps Can Support Universal Computation, Mathematical Proofs Show - Bioengineer.org",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObTZFbHdRbWQxTFN4TFFMSDRwa0RqTmZkWWg0ZGtuQlVrQmtqenJrUUVNZTExOEhOS2R2UTl2U2NBTVpoVE02bFJTUnFQZ3VHbHBwU1plYlBiWE1UMFVUa3ZPOVctTVI1dmJKRk9ZTE9FTnFBZTExMzVOc2Frd2dLZlEyUmVjeFhmSm9lV2V6LUN4S2l1S1k1aC1wRHV4bFlzaDZHX2RRNVBFal9n?oc=5",
+     "date": "Sat, 12 Dec 2026",
+     "source": "Bioengineer.org"
+    },
+    {
+     "title": "From Impasse to Adaptation: An Integrated LLM Supporting Meta-Cognition in a Cognitive Architecture - The Association for the Advancement of Artificial Intelligence",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51aGcxc2JCSXR6bURfWnhqdnQ1RUtzM05QckRWSzJ4eTRZbTlKNHRpRnU5Y2w4ZDFwckl5cUM5bUdPZzRYdGpoNVZySUJnS0J0SjdfVkFrcnFVMnM3Q0R4TlBoLU82VWRO?oc=5",
+     "date": "Fri, 06 Nov 2026",
+     "source": "The Association for the Advancement of Artificial Intelligence"
+    },
+    {
+     "title": "Codette: a multi-perspective cognitive architecture with memory and meta-cognitive strategy evolution - Nature",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTWFvek1DR3Exa09iLU1vRkQ2YmI5UDcyb1VUTUxfSU82Z21DOGR6RVNBX1Y4UE40SE5DTWotX0VtTHlNN0RqQXl2eWNMU0FOSHFKSlJlX1llaHYteWo0?oc=5",
+     "date": "Fri, 31 Jul 2026",
+     "source": "Nature"
+    }
+   ]
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "openalex",
+   "n": 3,
+   "items": [
+    {
+     "title": "A perceptual account of symbolic reasoning",
+     "year": 2014,
+     "cited_by_count": 127,
+     "doi": "https://doi.org/10.3389/fpsyg.2014.00275",
+     "url": "https://openalex.org/W2065588383",
+     "type": "article"
+    },
+    {
+     "title": "Neural, symbolic and neural-symbolic reasoning on knowledge graphs",
+     "year": 2021,
+     "cited_by_count": 212,
+     "doi": "https://doi.org/10.1016/j.aiopen.2021.03.001",
+     "url": "https://openalex.org/W3157651462",
+     "type": "article"
+    },
+    {
+     "title": "Inter-GPS: Interpretable Geometry Problem Solving with Formal Language and Symbolic Reasoning",
+     "year": 2021,
+     "cited_by_count": 678,
+     "doi": "https://doi.org/10.18653/v1/2021.acl-long.528",
+     "url": "https://openalex.org/W3176371077",
+     "type": "conference-paper"
+    }
+   ]
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "wikipedia",
+   "n": 3,
+   "items": [
+    {
+     "title": "Neuro-symbolic AI",
+     "snippet": "ability to better represent, reason and generalize. Thus, neuro-symbolic AI provides a reasoning infrastructure to state-of-the-art machine learning for solving"
+    },
+    {
+     "title": "Symbolic artificial intelligence",
+     "snippet": " symbolic programming languages, agents, multi-agent systems, the semantic web, and the strengths and limitations of formal knowledge and reasoning systems"
+    },
+    {
+     "title": "Computer algebra",
+     "snippet": "In mathematics and computer science, computer algebra, also called symbolic computation or algebraic computation, is the study and development of algorithms"
+    }
+   ]
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "wikipedia_zh",
+   "n": 3,
+   "items": [
+    {
+     "title": "自动推理",
+     "snippet": "人工智能研究者设计了推理语言模型，能够在生成答案前花费额外时间进行推理，以及利用符号化的推理系统（英语：Reasoning system）来防止幻觉的神经符号（英语：Neuro-symbolic AI）架构。 形式逻辑的发展在自动推理领域中发挥了重要作用，而自动推理本身又推动了人工智能的发展。形式"
+    },
+    {
+     "title": "混合智能系統",
+     "snippet": "2006 A.S. d&#039;Avila Garcez, Luis C. Lamb &amp; Dov M. Gabbay. Neural-Symbolic Cognitive Reasoning （页面存档备份，存于互联网档案馆）. Cognitive Technologies, Springer (2009)."
+    },
+    {
+     "title": "混合式神經-符號人工智慧",
+     "snippet": "Neural-Symbolic Learning and Reasoning: Contributions and Challenges. AAAI Spring Symposium - Knowledge Representation and Reasoning: Integrating Symbolic and"
+    }
+   ]
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "gnews",
+   "n": 3,
+   "items": [
+    {
+     "title": "Synergizing LLMs and Formal Methods for Neural-Symbolic Reasoning - Communications of the ACM",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQk9WXzBqZ0VVZnZiYzVSQ0g4MGdJbnlHUHFOM2J3ZGVkOWRlNzA0LXV0SXdwU1RMOWVuaTZyZk0yRjA5MUNMbnJWbFh6UTlRcWl0VW9ldE5zM3RIeVNoek5oU1dMVDYzVmRwU3lNd08zYzd0SDRFVUtIWDZTeVM1czJwc3BKc0dmVEdXOFdDYjZpci1lMWIzUnpRWEM?oc=5",
+     "date": "Tue, 10 Nov 2026",
+     "source": "Communications of the ACM"
+    },
+    {
+     "title": "Neurosymbolic AI: Solving AI's reliability [roblem - World Economic Forum",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUnZ3RGtGakJpVXRpQ25BYXdtcXMzQ2tJSDQzVXNQWHhhazBtZkk5VW5CZ2xodXVBdWZBSGkxYlN0UXhMVzFmOEtOc0ZWMTd6ZjBDQ1NkOWV2RzJpdjN5eENrWU54RlBYNWhDRnhxcV9iZDZaM0V6RFNadVVSV0Z1V1RIbWloaWIzQWdZX0RZOEhWYmtjZ3dIRnBvWWpWaWs3amc?oc=5",
+     "date": "Thu, 19 Nov 2026",
+     "source": "World Economic Forum"
+    },
+    {
+     "title": "A tiered deep learning and symbolic reasoning framework for safe, explainable disease diagnosis - Nature",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4c05lUWxCZnIwR3UxOUZqVDRVNTRaWXpwbnA0MlFGdWt5czFjMVIwVDBPN09JLThyUHVFbkFZZ29JYkJTVWhKM01ic2U2YndaaG92M2N1NVAzTTRzQURF?oc=5",
+     "date": "Thu, 10 Sep 2026",
+     "source": "Nature"
+    }
+   ]
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "openalex",
+   "n": 3,
+   "items": [
+    {
+     "title": "Analogical Reasoning",
+     "year": 2012,
+     "cited_by_count": 402,
+     "doi": "https://doi.org/10.1016/b978-0-12-375000-6.00022-7",
+     "url": "https://openalex.org/W4254579240",
+     "type": "reference-entry"
+    },
+    {
+     "title": "Similarity and Analogical Reasoning",
+     "year": 1989,
+     "cited_by_count": 769,
+     "doi": "https://doi.org/10.1017/cbo9780511529863",
+     "url": "https://openalex.org/W1486477330",
+     "type": "book"
+    },
+    {
+     "title": "A model for analogical reasoning",
+     "year": 1973,
+     "cited_by_count": 327,
+     "doi": "https://doi.org/10.1016/0010-0285(73)90023-6",
+     "url": "https://openalex.org/W1997423404",
+     "type": "article"
+    }
+   ]
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "wikipedia",
+   "n": 3,
+   "items": [
+    {
+     "title": "Analogy",
+     "snippet": "broader sense, analogical reasoning is a cognitive process of transferring meaning or information of a particular subject (the analog, or source) onto"
+    },
+    {
+     "title": "Logical reasoning",
+     "snippet": "includes forms of non-deductive reasoning, such as inductive, abductive, and analogical reasoning. The forms of logical reasoning have in common that they use"
+    },
+    {
+     "title": "Structure-mapping theory",
+     "snippet": "Structure-mapping theory is a theory of analogical reasoning, developed by Dedre Gentner, and for which she was awarded the 2016 David E. Rumelhart Prize"
+    }
+   ]
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "wikipedia_zh",
+   "n": 3,
+   "items": [
+    {
+     "title": "類比",
+     "snippet": "Sim^ilarity and analogical reasoning（pp. 413-437）. Cambridge: Cambridge University Press. 4. Gentner, D.（1988）. Analogical inference and analogical access. In"
+    },
+    {
+     "title": "鄧克輻射難題",
+     "snippet": "(PDF)于2019-04-03）.  Vosniadou, Stella; Ortony, Andrew. Similarity and Analogical Reasoning. Cambridge University Press. 1989 [2019-04-07]. ISBN 9780521389358"
+    },
+    {
+     "title": "非形式謬誤",
+     "snippet": "2017 [20 May 2017]. （原始内容存档于2019-04-02）.  Bartha, Paul. Analogy and Analogical Reasoning. The Stanford Encyclopedia of Philosophy. Metaphysics Research Lab"
+    }
+   ]
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "gnews",
+   "n": 3,
+   "items": [
+    {
+     "title": "The Curious Case of Analogies: Investigating Analogical Reasoning in Large Language Models - The Association for the Advancement of Artificial Intelligence",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tMjM3UDI4Y0pnTGNtLXdKUkQ3NVJ4Q2tRTUx3VVcwWGxCSGVjUFljNTVEcXZKTDFjam0ySUZ6bGtWcEpudFM5a0NUTm9DdU1pTVhYS0RBRkJ5ZkM4MS0yVnRQMm4?oc=5",
+     "date": "Sat, 14 Mar 2026",
+     "source": "The Association for the Advancement of Artificial Intelligence"
+    },
+    {
+     "title": "MARE: Multimodal Analogical Reasoning for Disease Evolution-Aware Radiology Report Generation - The Association for the Advancement of Artificial Intelligence",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94VHgzU0tiODBpN282QkZNNU1TMjlwZVZYYUx0NTJNT29zbHdMQ1Nhd1lscXNpaUlRcWFFWWR5SWNoQ2lwQUpuT2JLOHBaNG9WVnlpWE1DWGl5WG1XM212Uy1vQm8?oc=5",
+     "date": "Sat, 14 Mar 2026",
+     "source": "The Association for the Advancement of Artificial Intelligence"
+    },
+    {
+     "title": "Is US War With China Inevitable? Thucydides Trap and Analogical Reasoning - Australian Institute of International Affairs",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUklBM2lJVnI1RDFsZEdZdUZqcmdFT3BaenY0eEs2TldwVmQ1UWw2SnpUdUVVUms0RXp6aV94WGFYbU40YTd6TDZfYl9LZFdITnhLcnlwalJmVFNoV2VPYnhLY3JIWEQ1Q0Z1cFkyeE12ajRuekdmMVNJSnhiQnhYdXhiRl9lQWZCNnpreUVzV0VDS1JjX0wxMVV0MzBWcXdLbVg3RTVnb0FyOW1Id2F1RG1kTHBrSWczWllsd25WSWdoMl8zSXdRRjhSUQ?oc=5",
+     "date": "Thu, 23 Jul 2026",
+     "source": "Australian Institute of International Affairs"
+    }
+   ]
+  },
+  {
+   "topic": "causal inference",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "causal inference",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "causal inference",
+   "source": "wikipedia_zh",
+   "n": 3,
+   "items": [
+    {
+     "title": "潜在结果模型",
+     "snippet": "&quot;Counterfactual Causal Analysis&quot;: a webpage maintained by Stephen Morgan, Christopher Winship, and others with links to many research articles on causal inference."
+    },
+    {
+     "title": "因果推斷",
+     "snippet": "因果分析（英语：Causal analysis） 布拉德福德·希爾準則 格蘭傑因果關係 多元統計 偏最小二乘回歸 病發（英语：Pathogensis） 病理學 回歸分析 轉移熵 Pearl, Judea. Causal inference in statistics: An overview"
+    },
+    {
+     "title": "干擾因素",
+     "snippet": "Greenland, S.; Robins, J. M.; Pearl, J. Confounding and Collapsibility in Causal Inference. Statistical Science. 1999, 14 (1): 29–46. doi:10.1214/ss/1009211805 "
+    }
+   ]
+  },
+  {
+   "topic": "causal inference",
+   "source": "gnews",
+   "n": 1,
+   "items": [
+    {
+     "title": "CAUSALab Explores Causal Inference in Cancer - Harvard T.H. Chan School of Public Health",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXk4cnlzbHJERHFfTGtNbVBCOHk4NjFuQmp1VmVJSmtSckk2VkRHOFJCUUZBejFrdjF0SUtNYW1VWkd6T2FITkJsY01jNmhwVnZERjBydU9lWk1IMWxJOExNdzlSbGpXX2F0VlFrUjhyWGM1TU5lQVQyclNGNWdOLVZBQWJtTHlsRzl6Qg?oc=5",
+     "date": "Thu, 17 Dec 2026",
+     "source": "Harvard T.H. Chan School of Public Health"
+    }
+   ]
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "openalex",
+   "n": 3,
+   "items": [
+    {
+     "title": "Evolutionary algorithms and emergent intelligence",
+     "year": 1993,
+     "cited_by_count": 52,
+     "doi": null,
+     "url": "https://openalex.org/W89261949",
+     "type": "dissertation"
+    },
+    {
+     "title": "Genetic Programming and Emergent Intelligence",
+     "year": 2003,
+     "cited_by_count": 78,
+     "doi": "https://doi.org/10.7551/mitpress/1108.003.0009",
+     "url": "https://openalex.org/W167517725",
+     "type": "book-chapter"
+    },
+    {
+     "title": "The Stabilization of Emergent Intelligences",
+     "year": 2025,
+     "cited_by_count": 0,
+     "doi": "https://doi.org/10.5281/zenodo.16310112",
+     "url": "https://openalex.org/W7235743113",
+     "type": "preprint"
+    }
+   ]
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "wikipedia",
+   "n": 3,
+   "items": [
+    {
+     "title": "Artificial intelligence in video games",
+     "snippet": "Artificial Intelligence and Interactive Digital Entertainment. 1 (1). ISSN 2334-0924. Archived from the original on 3 August 2025. &quot;Emergent Intelligence in Games&quot;"
+    },
+    {
+     "title": "Emergence",
+     "snippet": "philosophers to use the term &quot;emergent&quot; in its philosophical sense were the &quot;British Emergentists&quot;, who characterised life as an emergent phenomenon. This tradition"
+    },
+    {
+     "title": "Emergent Labs",
+     "snippet": "Emergent, also known as Emergent Labs, is an Indian artificial intelligence (AI) software company with operations in San Francisco and Bengaluru. It operates"
+    }
+   ]
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "wikipedia_zh",
+   "n": 3,
+   "items": [
+    {
+     "title": "人工智能",
+     "snippet": "人工智能（英語：artificial intelligence，缩写为AI）指让计算机完成那些以往需要人类智慧才能应付的任务，比如学习、推理、解决问题、感知和决策。它横跨工程学、数学和计算机科学，目标是研究并开发相关方法和软件，让机器能感知环境、运用学习和智能采取行动，从而更可能达成既定目标。"
+    },
+    {
+     "title": "交互式叙事",
+     "snippet": "交互式叙事涵盖许多不同的研究领域，包括 心理学、 社会的、 认知科学， 语言学， 自然语言加工， 用户界面设计， 计算机科学和自然发生智能(emergent intelligence)。 这些学科涵盖在人机互动 (HCI)范畴之下、是科学和人文学科的交叉。 创作优秀的交互式叙事系统的困难在于不同领域的专业人员"
+    },
+    {
+     "title": "机器人学术语表",
+     "snippet": "(mechanics)，自由度 (工程学) Delta robot，Delta机器人——一种高速、轻载的平动型并联机器人 Drone art，无人机艺术 Emergent behaviour，涌现行为——集体特性并非来源于个体的累加 Explosive ordnance disposal robot，爆炸物处理机器人"
+    }
+   ]
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "gnews",
+   "n": 3,
+   "items": [
+    {
+     "title": "Nuvoton and Kyoto University Establish Emergent Intelligence Systems Chair for AI Research - EEHerald",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWFlNNTIxTG9kbWFSbFBadTU1bUNNTlByR1dlbmU3ZWFFNGpQcGhlU0dzUmlYQlpudklfd3p4WUZncVVrZkxVMlBwZk9CZS0xYjAxY1BkTHYxWGhqWVV3SkJPcGhmWUM4Tk1RQ3ZNUGhYVzU2VEI1QUx1N0FLaU1ySTV1LXZfTnhpRXpYQ3IxYmYzd2kwclRKTmppSQ?oc=5",
+     "date": "Tue, 15 Dec 2026",
+     "source": "EEHerald"
+    },
+    {
+     "title": "Does intelligence ‘emerge’ in large language models? - Santa Fe Institute",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHVTRm8yZ2ZLNmFkbGxtRmNrSEZCb1d4b0R5X09RRXZ3akQ3cUczdUxqUFlzSU5aWmdUYTFkLTl0RlJVbFp0M2gzdjl4b0IwVTkteTBSWjdDWmJyZ280dkpvNXgzY3pBTk9ZVDdxbFJ6R2IxYlN2SE1Wdm9PWEUwZE9HVGFNdDJ1eWxPeHoxV2Jsblo5?oc=5",
+     "date": "Thu, 02 Jul 2026",
+     "source": "Santa Fe Institute"
+    },
+    {
+     "title": "Reinforcement Failing guides the discovery of emergent physical dynamics in adaptive tumor therapy - Nature",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82cF9KVkRHNkh5Ui11dkkwOVZiSzIzNHJEcHNtRHRxbkY2Z1VjbkN1MnZLUHZXUEs1VVcyRGZSN0N3X1FyN3o1aEtvMnVUTzJZa0FlX0RaR0otTU9BbXVr?oc=5",
+     "date": "Thu, 08 Oct 2026",
+     "source": "Nature"
+    }
+   ]
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "wikipedia_zh",
+   "n": 3,
+   "items": [
+    {
+     "title": "Google知识图谱",
+     "snippet": "Google知识图谱（英語：Google Knowledge Graph，也称Google知识图）是Google的一个知识库，其使用语义检索从多种来源收集信息，以提高Google搜索的质量。知识图谱2012年加入Google搜索，2012年5月16日正式发布，首先可在美国使用。知识图谱除了显示其他"
+    },
+    {
+     "title": "知識圖譜",
+     "snippet": "知识图谱（英語：Knowledge Graph），是结构化的语义知识库，用于以符号形式描述物理世界中的概念及其相互关系。其基本组成单位是“实体-关系-实体”三元组，以及实体及其相关属性-值对，实体间通过关系相互联结，构成网状的知识结构。知识图谱可以实现Web从网页链接向概念链接转变，支持用户按主题"
+    },
+    {
+     "title": "科学知识图谱",
+     "snippet": "献间的引用关系，以及关键词间的共现关系。 在中国大陆地区，科学知识图谱常被简称为知识图谱，但其内涵不同于Google所提出的知识图谱（Knowledge Graph），科学知识图谱是图书情报学领域的概念，侧重于以可视化的方式表示知识单元的联系，Google知识图谱是计算机领域的概念，侧重于以结构化"
+    }
+   ]
+  },
+  {
+   "topic": "neuro-symbolic",
+   "source": "openalex",
+   "n": 3,
+   "items": [
+    {
+     "title": "Neuro-symbolic artificial intelligence: a survey",
+     "year": 2024,
+     "cited_by_count": 358,
+     "doi": "https://doi.org/10.1007/s00521-024-09960-z",
+     "url": "https://openalex.org/W4399387213",
+     "type": "review"
+    },
+    {
+     "title": "Neuro-symbolic approaches in artificial intelligence",
+     "year": 2022,
+     "cited_by_count": 300,
+     "doi": "https://doi.org/10.1093/nsr/nwac035",
+     "url": "https://openalex.org/W4213454368",
+     "type": "article"
+    },
+    {
+     "title": "Neuro-Symbolic Program Synthesis",
+     "year": 2016,
+     "cited_by_count": 250,
+     "doi": "https://doi.org/10.48550/arxiv.1611.01855",
+     "url": "https://openalex.org/W2550120381",
+     "type": "preprint"
+    }
+   ]
+  },
+  {
+   "topic": "neuro-symbolic",
+   "source": "wikipedia",
+   "n": 1,
+   "items": [
+    {
+     "title": "Hybrid intelligent system",
+     "snippet": "artificial intelligence subfields, such as: Neuro-symbolic systems Neuro-fuzzy systems Hybrid connectionist-symbolic models Fuzzy expert systems Connectionist"
+    }
+   ]
+  },
+  {
+   "topic": "neuro-symbolic",
+   "source": "wikipedia_zh",
+   "n": 1,
+   "items": [
+    {
+     "title": "人",
+     "snippet": "beat: entrainment of brain activity by musical rhythm and pleasantness. NeuroImage. December 2014, 103: 55–64. PMID 25224999. doi:10.1016/j.neuroimage"
+    }
+   ]
+  },
+  {
+   "topic": "neuro-symbolic",
+   "source": "gnews",
+   "n": 3,
+   "items": [
+    {
+     "title": "What is neuro-symbolic AI? - University of Cincinnati",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wcy1qNUpLTGxFRktlNEs5bFRFMG9SMW14eTNOcGVGUTNpblRJd3JkVmJSX1RZNF9OajNQNHhfaEpLNVQ5RlJRNkFIYzlra19vZTNiQnhZb09SN05PUkVBNGdOVFVnd2VvWHRaXzd1eWIyQXFfYndGNF9UMA?oc=5",
+     "date": "Thu, 02 Jul 2026",
+     "source": "University of Cincinnati"
+    },
+    {
+     "title": "NeuroSymbolic-RLNet: a neuro-symbolic reinforcement learning framework for transparent sequential decision-making - Nature",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4TjBUMDBGeS05ZnBjVWcxTEJqdi1jclUzWU9kXzg4d0RXOHBwRVR1UXpKeTZnQzJ6VDZ6dHVwMjJfaUY0ZDJ1bHpjSmZJQkVVQzNQUlJRdlNHLVgxbHVN?oc=5",
+     "date": "Sun, 04 Oct 2026",
+     "source": "Nature"
+    },
+    {
+     "title": "The Future Is Neuro-Symbolic: Where Has It Been, and Where Is It Going? - The Association for the Advancement of Artificial Intelligence",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XbHhhR19GS1g4YlhfeGM1ZzNJMERYdHFfczNMNlJMUkUyMkZweGh4U3I2QnA1MXc4b3Vuc2pDWDBRaVQzckItXzNiTmxlNDVTaWhrRGlPSGl4aHZ1bVE5Rjd2eXE?oc=5",
+     "date": "Sat, 14 Mar 2026",
+     "source": "The Association for the Advancement of Artificial Intelligence"
+    }
+   ]
+  },
+  {
+   "topic": "知识图谱",
+   "source": "openalex",
+   "n": 3,
+   "items": [
+    {
+     "title": "电厂设备知识图谱",
+     "year": 2025,
+     "cited_by_count": 0,
+     "doi": "https://doi.org/10.57760/sciencedb.34116",
+     "url": "https://openalex.org/W7117258960",
+     "type": "dataset"
+    },
+    {
+     "title": "知识图谱约束论",
+     "year": 2026,
+     "cited_by_count": 0,
+     "doi": "https://doi.org/10.5281/zenodo.23519744",
+     "url": "https://openalex.org/W7223100426",
+     "type": "article"
+    },
+    {
+     "title": "基于知识图谱增强与检索重排的归纳多模态知识图谱补全",
+     "year": 2026,
+     "cited_by_count": 0,
+     "doi": "https://doi.org/10.12068/j.issn.1005-3026.2026.20260031",
+     "url": "https://openalex.org/W7249774671",
+     "type": "article"
+    }
+   ]
+  },
+  {
+   "topic": "知识图谱",
+   "source": "wikipedia",
+   "n": 3,
+   "items": [
+    {
+     "title": "Crayfish as food",
+     "snippet": "&quot;一个夏天卖一千亿，小龙虾何以成就&quot;夜宵界网红&quot;？ - 21财经&quot;. m.21jingji.com. Retrieved 2025-12-07. &quot;【步骤图】法国小龙虾的做法_法国小龙虾的做法步骤_菜谱_下厨房&quot;. m.xiachufang.com. Retrieved 2025-12-07. Zhang, Sarah (2018-02-05)"
+    },
+    {
+     "title": "List of Qing dynasty princes consorts",
+     "snippet": "Vol. 35. &quot;皇帝之女非&quot;格格&quot; 清朝公主&quot;大盘点&quot;（图）&quot;. news.cri.cn. Retrieved 2020-12-14. 《中国民族史人物辞典》. Aisin Gioro, Hongzhou (1735). 《八旗满洲氏族通谱》. Song, Zhanrong (1992). &quot;Draft"
+    },
+    {
+     "title": "Bai people",
+     "snippet": " Retrieved 2024-10-29. 昆明市饮食公司 (1982). 云南菜谱 (in Chinese). 云南人民出版社. p. 12. Retrieved 2024-10-29. 中国妇女知识全书 (in Chinese). 中国妇女出版社. 1995. p. 926. ISBN 978-7-80016-622-8"
+    }
+   ]
+  },
+  {
+   "topic": "知识图谱",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "gnews",
+   "n": 3,
+   "items": [
+    {
+     "title": "Using knowledge graphs in drug discovery (Part 2): how they’re shaping scientific progress | Article - Drug Target Review",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVDNuQ1gxeTQwVGVaNGVjNGd3d3drLUJkSnZfTnVkdHpWVHFMN0xPX1JYbVRFUXNJNHI1OEVSRTltMEtQV3UySFZRX2xjUjVoeWRpT0JQR2RHOGNuRHhOdUoxTFkxWTNMMFotQ1prTU5XdnFqSVQwczFFSk05WUtlYWhnRFhPRkNqSEtOTjhKNXcycXVKM3N3YUlRMWN2b0RWS3VpZEJkLTkwTkdUX2hEYkVsYmw5TnhKV2pNc1lZUWJ0cnBsZjZhWklxdlFmU1U?oc=5",
+     "date": "Sat, 04 Apr 2026",
+     "source": "Drug Target Review"
+    },
+    {
+     "title": "Low Trust Stymies Emergence of a ‘Chinese Palantir’ - Substack",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fSEhBcGw5V0tYSmJyMVo4d1BBUzRtU0tyUC1Vd3dmbzhaSEQwZ1Q0dlduOXcxSkNJbkVYSG9GZWlEWkdtTjg0X2dMaWp0RmMxcUd4YnBuSkMyV1BoZ2M3NmtZV29XVEdzbXl3Y3AxeERwS2s?oc=5",
+     "date": "Sun, 27 Sep 2026",
+     "source": "Substack"
+    },
+    {
+     "title": "LLM Knowledge Graph Builder: From zero to GraphRAG in five minutes - Neo4j",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11RTdteVpSNXRVRkFOcGlOQmoyQzRyRGFWVW5iRnBvWWN0UzAtaGVWa3VBM0VTS2JWRUhWNUJzLUJDTXNHTzhhWUEyTkxRbTEyMF9tbmEwTVZIQTluc0hTR3Q0YlpfbDVmQkxmMEJNQkJtVWxpVHdzWFd3?oc=5",
+     "date": "Wed, 19 Jun 2024",
+     "source": "Neo4j"
+    }
+   ]
+  },
+  {
+   "topic": "因果推断",
+   "source": "openalex",
+   "n": 3,
+   "items": [
+    {
+     "title": "计量经济学中的因果推断：过去、现在与未来",
+     "year": 2025,
+     "cited_by_count": 0,
+     "doi": "https://doi.org/10.13471/j.cnki.jsysusse.2025.01.008",
+     "url": "https://openalex.org/W7248845023",
+     "type": "article"
+    },
+    {
+     "title": "因果推断在公共卫生领域的研究进展与应用",
+     "year": 2024,
+     "cited_by_count": 0,
+     "doi": null,
+     "url": "https://openalex.org/W7250150743",
+     "type": "article"
+    },
+    {
+     "title": "统计相关还是真实因果？——基于“因果推断”的新兴研究范式",
+     "year": 2018,
+     "cited_by_count": 0,
+     "doi": "https://doi.org/10.19622/j.cnki.cn36-1005/f.2018.08.004",
+     "url": "https://openalex.org/W2967663413",
+     "type": "article"
+    }
+   ]
+  },
+  {
+   "topic": "因果推断",
+   "source": "gnews",
+   "n": 1,
+   "items": [
+    {
+     "title": "Methods in causal inference. Part 3: measurement error and external validity threats - Cambridge University Press & Assessment",
+     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNLVJabnQ1RXlxX2MtWmFQMk5PRTIwSFZMZFltUlhVcDlFbzVmLWJtRzNiNHF5QmdpTW8zUmdWTjF6Y3VvQXRPNS02ZDNMUU8yYXM2TUVoU1BzZkpWS0JWb254Vno3T0RUU3NKd2YyWnBRa0J0UFdiM0gycEIyS1pQTWw4MTJWMU5qUnRtMWQ0czl3ZkRMNjBDZlo3ZEVhMmRHUGhrREYzWFlPLTh3bnhMU2JndVZhWDRuSjUzc25RMUc0cGlMTlNYdHJveWx0UG5Ga212TUVaQi1MR0ZxQWUyVTVWY3BZenhTRlA1cGl1RnZNbG03Q0RZWXdvcjd3NnhNcFN1S28wckI3RkJxTDZkQlJ6TjBmSUFGNHRn?oc=5",
+     "date": "Tue, 01 Oct 2024",
+     "source": "Cambridge University Press & Assessment"
+    }
+   ]
+  }
+ ],
+ "errors": [
+  {
+   "topic": "cognitive architecture",
+   "source": "arxiv",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "arxiv",
+   "error": "HTTPError: HTTP Error 429: Unknown Error"
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "arxiv",
+   "error": "HTTPError: HTTP Error 429: Unknown Error"
+  },
+  {
+   "topic": "causal inference",
+   "source": "arxiv",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "arxiv",
+   "error": "HTTPError: HTTP Error 429: Unknown Error"
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "arxiv",
+   "error": "HTTPError: HTTP Error 429: Unknown Error"
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "gnews",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "topic": "neuro-symbolic",
+   "source": "arxiv",
+   "error": "HTTPError: HTTP Error 429: Unknown Error"
+  },
+  {
+   "topic": "知识图谱",
+   "source": "arxiv",
+   "error": "HTTPError: HTTP Error 429: Unknown Error"
+  },
+  {
+   "topic": "因果推断",
+   "source": "arxiv",
+   "error": "HTTPError: HTTP Error 429: Unknown Error"
+  },
+  {
+   "topic": "因果推断",
+   "source": "wikipedia",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "topic": "因果推断",
+   "source": "wikipedia_zh",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
+ "dedup": {
+  "removed_history": 14,
+  "removed_within_batch": 7,
+  "history_pool_size": 85,
+  "rule": "DOI优先/否则归一化标题; 不可判保留; 去掉的留审计不静默丢",
+  "samples": [
+   {
+    "title": "Statistics and Causal Inference",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.1080/01621459.1986.10478354"
+   },
+   {
+    "title": "A Survey on Causal Inference",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.1145/3444944"
+   },
+   {
+    "title": "An Introduction to Causal Inference",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.2202/1557-4679.1203"
+   },
+   {
+    "title": "Causal inference",
+    "source": "wikipedia",
+    "why": "history",
+    "fp": "title:causalinference"
+   },
+   {
+    "title": "Rubin causal model",
+    "source": "wikipedia",
+    "why": "history",
+    "fp": "title:rubincausalmodel"
+   },
+   {
+    "title": "Causal model",
+    "source": "wikipedia",
+    "why": "history",
+    "fp": "title:causalmodel"
+   },
+   {
+    "title": "Causal inference for multiple risk factors and diseases from genomics data - Nat",
+    "source": "gnews",
+    "why": "history",
+    "fp": "title:causalinferenceformultipleriskfactorsanddiseasesfromge"
+   },
+   {
+    "title": "Survey Statistics: regression with survey data - Columbia University",
+    "source": "gnews",
+    "why": "history",
+    "fp": "title:surveystatisticsregressionwithsurveydatacolumbiauniver"
+   },
+   {
+    "title": "Knowledge Graphs",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.1145/3447772"
+   },
+   {
+    "title": "Knowledge Graphs",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.2200/s01125ed1v01y202109dsk022"
+   }
+  ]
+ }
+}
