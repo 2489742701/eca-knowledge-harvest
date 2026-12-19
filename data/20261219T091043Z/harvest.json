@@ -1,0 +1,750 @@
+{
+ "stamp": "20261219T091043Z",
+ "topics": [
+  "knowledge graph",
+  "symbolic reasoning",
+  "cognitive architecture",
+  "emergent intelligence",
+  "analogical reasoning",
+  "引力波",
+  "知识图谱",
+  "榫卯"
+ ],
+ "sources": [
+  "arxiv",
+  "openalex",
+  "crossref",
+  "europepmc",
+  "doaj",
+  "wikipedia",
+  "wikipedia_zh",
+  "gnews"
+ ],
+ "results": [
+  {
+   "topic": "knowledge graph",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "europepmc",
+   "n": 3,
+   "items": [
+    {
+     "title": "The IGVF Catalog Knowledge Graph",
+     "doi": "10.64898/2026.11.20.768224",
+     "pmid": "PPR1375470",
+     "source": "PPR",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/PPR/PPR1375470"
+    },
+    {
+     "title": "Every Cure Knowledge Graph: A Unified Biomedical Knowledge Graph for Drug Repurposing",
+     "doi": "10.64898/2026.08.26.747253",
+     "pmid": "PPR1310173",
+     "source": "PPR",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/PPR/PPR1310173"
+    },
+    {
+     "title": "MuscleKG: An Integrative Knowledge Graph Framework for Muscle Biology",
+     "doi": "10.64898/2026.11.28.769892",
+     "pmid": "PPR1381473",
+     "source": "PPR",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/PPR/PPR1381473"
+    }
+   ]
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "gnews",
+   "n": 1,
+   "items": [
+    {
+     "title": "VitaGraph: building a knowledge graph for biologically relevant learning tasks | Scientific Data - Nature",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xZGlVaDlTYVZNVUNJUDVVVVBrT0FBOVhTYkNnSWszYTB2NzRHQ18yTEs0NHdoQjVZb0VIRVM4RmdOZTJDdkZQNkEtbFl3amRXbHlCUzVYYUsxSlNwOWdB?oc=5",
+     "date": "Tue, 14 Jul 2026",
+     "source": "Nature"
+    }
+   ]
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "europepmc",
+   "n": 3,
+   "items": [
+    {
+     "title": "Neuro-symbolic reasoning engine for tax optimisation.",
+     "doi": "10.3389/frai.2026.1802755",
+     "pmid": "42180301",
+     "source": "MED",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/42180301"
+    },
+    {
+     "title": "Interpretable Forecasting of Kidney Cancer Progression via Generative AI and Symbolic Reasoning",
+     "doi": "10.64898/2026.08.23.746526",
+     "pmid": "PPR1305999",
+     "source": "PPR",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/PPR/PPR1305999"
+    },
+    {
+     "title": "Knowledge graphs as pedagogical bridges for symbolic reasoning in hybrid AI systems: a perspective.",
+     "doi": "10.3389/frai.2026.1739692",
+     "pmid": "42369003",
+     "source": "MED",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/42369003"
+    }
+   ]
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "gnews",
+   "n": 1,
+   "items": [
+    {
+     "title": "Neuro-symbolic reasoning engine for tax optimisation - Frontiers",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRDdKcW9hLWFFZ2hrVWxyb3BHZWJncklyUjZva2p3M0JQeGpWTDJBSlBneWFjUy1zbzlWR0pYV3dkY3JKX2tRRHd6eW5aWmpBeGFua0xrQkF4MDVNYTlQRTd3bWc5V2x6a2RLSGh1QjVKcUhScXZTckwtbXFvYjN1cDBpU3hnRGFOenhrWHBXd09ma3BSY2lVd3lKY1FnRUkwcmc?oc=5",
+     "date": "Fri, 10 Apr 2026",
+     "source": "Frontiers"
+    }
+   ]
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "europepmc",
+   "n": 3,
+   "items": [
+    {
+     "title": "CAVL: A Cognitive Architecture for Vigilant Learning",
+     "doi": "10.31234/osf.io/c294v_v1",
+     "pmid": "PPR1341914",
+     "source": "PPR",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/PPR/PPR1341914"
+    },
+    {
+     "title": "Unpacking the cognitive architecture of motor working memory.",
+     "doi": "10.3758/s13423-026-03044-w",
+     "pmid": "43113851",
+     "source": "MED",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/43113851"
+    },
+    {
+     "title": "The cognitive architecture of degraded speech intelligibility.",
+     "doi": "10.1016/j.cognition.2026.106692",
+     "pmid": "42659749",
+     "source": "MED",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/42659749"
+    }
+   ]
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "wikipedia",
+   "n": 1,
+   "items": [
+    {
+     "title": "CLARION (cognitive architecture)",
+     "snippet": "(CLARION) is a computational cognitive architecture that has been used to simulate many domains and tasks in cognitive psychology and social psychology"
+    }
+   ]
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "wikipedia_zh",
+   "n": 1,
+   "items": [
+    {
+     "title": "Soar (認知架構)",
+     "snippet": "泛使用Soar来建立智慧代理人和认知模型 。目前對Soar最全面的描述是2012年出版的《Soar認知架構》（The Soar Cognitive Architecture）。 Soar涵蓋了通用智慧在计算结构上的多个假设，而當中有许多假設与其他认知架构是相通的，包括由约翰·罗伯特·安德森创建的AC"
+    }
+   ]
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "gnews",
+   "n": 2,
+   "items": [
+    {
+     "title": "Why cognitive architecture is the new moat in enterprise AI - ET Enterprise AI",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMXBjMFNPTzc0OTR5Rm03Q2xabXF4WTh2SVduRDMtcVNOTXgtN0dVSU9DRUcyTHd4TU1TOHRUQW14T2hDdU5UWXFWbnhLVFZzOUItWmdVWTRCbFhoTTF4QWNSYnhUamNFUng1R2JtQW5udEc5ZGozTFB6ZzhvUU1meEprWWdrT3R4U1BqaU54RUR2SFNBMUEyVGE1UnlOV3ZzYmJGZzdjOVloT2dLRGR3NnVuTjlXV2VKSVZEQ3l5ZjFjamJuN0RtMS1aSVI5Z9IB0wFBVV95cUxQUVl3a3pDM0hzYWtzMHhPbWJ6ajE3XzI2M0xYLTM3SnJWWmtKdWNub3Byc3JaTFlfVTNKblF3ekZ4WHhXZE5iTEprbWtMQVZFeFRLRldjdUZCQXJsS2ZNUzF3QWVRNk1GU2VsdDI0Mm9zd09hb1dWWkVjMTZDd3Z6ZjZ0NGstZnVGZTdVZlBNZ0FpM1Mxd0FJRXZVeHNqMlZCaDV2U2M5Z0E3SGgzWjU1V0N3UzNfX1VUUmJhVGI2OVBzX2J1RDVVd3NIYnNkWXF1THBj?oc=5",
+     "date": "Fri, 18 Dec 2026",
+     "source": "ET Enterprise AI"
+    },
+    {
+     "title": "Navigation and Interaction for Blind Users via a Cognitive Architecture - The Association for the Advancement of Artificial Intelligence",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TRWM4NkFnSF9JSHktNzZyYXpmYWk5el9kQnE2d0RsWWx4TDhDenBoazY1WGNreVZ6S1hXeDR5bnJRYjdiRWR2MkE4YWxZeUhPa2dhSzRjMjRKbnd1SUdBOElmNGc?oc=5",
+     "date": "Sat, 14 Mar 2026",
+     "source": "The Association for the Advancement of Artificial Intelligence"
+    }
+   ]
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "europepmc",
+   "n": 3,
+   "items": [
+    {
+     "title": "Thermodynamic neural networks and intersection theory: an ontological hypothesis of emergent intelligence.",
+     "doi": "10.1007/s11571-026-10438-y",
+     "pmid": "42007436",
+     "source": "MED",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/42007436"
+    },
+    {
+     "title": "Discrete memristive spiking neural networks: investigating information flow, synchronization, and emergent intelligence.",
+     "doi": "10.1007/s11571-025-10384-1",
+     "pmid": "41306191",
+     "source": "MED",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/41306191"
+    },
+    {
+     "title": "A quantum-inspired, biomimetic, and fractal framework for self-healing AI code generation: bridging responsible automation and emergent intelligence.",
+     "doi": "10.3389/frai.2025.1662220",
+     "pmid": "41280880",
+     "source": "MED",
+     "year": "2025",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/41280880"
+    }
+   ]
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "wikipedia",
+   "n": 1,
+   "items": [
+    {
+     "title": "Large language model",
+     "snippet": "the slope of the line changes abruptly, and where larger models acquire &quot;emergent abilities&quot;. They arise from the complex interaction of the model&#039;s components"
+    }
+   ]
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "europepmc",
+   "n": 3,
+   "items": [
+    {
+     "title": "The Spanish version of the computerized dynamic test of analogical reasoning.",
+     "doi": "10.1016/j.actpsy.2026.106559",
+     "pmid": "41812397",
+     "source": "MED",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/41812397"
+    },
+    {
+     "title": "The Role of Artificial Intelligence in Preservice Science Teachers' Analogical Reasoning: Evidence from Analogy Design.",
+     "doi": "10.3390/jintelligence14060110",
+     "pmid": "42346725",
+     "source": "MED",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/42346725"
+    },
+    {
+     "title": "The Relationship Between Dynamic Assessment of Analogical Reasoning and Syntax in French-Speaking Children With and Without Developmental Language Disorder.",
+     "doi": "10.1044/2026_ajslp-25-00108",
+     "pmid": "42752161",
+     "source": "MED",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/42752161"
+    }
+   ]
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "europepmc",
+   "n": 3,
+   "items": [
+    {
+     "title": "[Effects of control strategies of the left ventricular assist device on the cardiorenal hemodynamics: an in-vitro model study].",
+     "doi": "10.7507/1001-5515.202603032",
+     "pmid": "42934142",
+     "source": "MED",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/42934142"
+    },
+    {
+     "title": "[End-to-end digital holographic phase reconstruction using an improved convolutional neural network].",
+     "doi": "10.7507/1001-5515.202507034",
+     "pmid": "42934135",
+     "source": "MED",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/42934135"
+    },
+    {
+     "title": "[Quantitative susceptibility reconstruction guided by a multi-scale T1-weighted image attention mechanism].",
+     "doi": "10.12122/j.issn.1673-4254.2026.09.23",
+     "pmid": "42812069",
+     "source": "MED",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/42812069"
+    }
+   ]
+  },
+  {
+   "topic": "引力波",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "europepmc",
+   "n": 3,
+   "items": [
+    {
+     "title": "[Overview of the application of knowledge graphs in the medical field].",
+     "doi": "10.7507/1001-5515.202204016",
+     "pmid": "37879936",
+     "source": "MED",
+     "year": "2023",
+     "cited_by_count": 2,
+     "url": "https://europepmc.org/article/MED/37879936"
+    },
+    {
+     "title": "[Knowledge Graph-Based Prediction of Potentially Inappropriate Medication].",
+     "doi": "10.12182/20230960108",
+     "pmid": "37866942",
+     "source": "MED",
+     "year": "2023",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/37866942"
+    },
+    {
+     "title": "Current situation and trend of translational research of acupuncture-moxibustion in treatment of aphasia based on knowledge graph analysis.",
+     "doi": "10.13702/j.1000-0607.20221182",
+     "pmid": "37984916",
+     "source": "MED",
+     "year": "2023",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/37984916"
+    }
+   ]
+  },
+  {
+   "topic": "知识图谱",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "gnews",
+   "n": 1,
+   "items": [
+    {
+     "title": "HOME-KGQA: A Benchmark Dataset for Multimodal Knowledge Graph Question Answering on Household Daily Activities - alphaXiv",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3Wi1vNEt4XzdGTUtDYmtOWE9kQ2lOTE9OTUFOWjVaOVRYN2lNeHpsYjdzRU1yVnZ4alVybTBueTk3N2FtRHl3b1JIcDdRMDBWM3NHdA?oc=5",
+     "date": "Mon, 19 Oct 2026",
+     "source": "alphaXiv"
+    }
+   ]
+  },
+  {
+   "topic": "榫卯",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "europepmc",
+   "n": 3,
+   "items": [
+    {
+     "title": "[Clinical efficacy of anterior cervical mortise-tenon corpectomy and fusion for the treatment of ossification of the posterior longitudinal ligament].",
+     "doi": "10.11817/j.issn.1672-7347.2026.260040",
+     "pmid": "42244293",
+     "source": "MED",
+     "year": "2026",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/42244293"
+    },
+    {
+     "title": "[Effectiveness of guide plate with mortise-tenon joint structure combined with off-axis fixation in treatment of Pauwels type &lt;b&gt;Ⅲ&lt;/b&gt; femoral neck fractures].",
+     "doi": "10.7507/1002-1892.202411083",
+     "pmid": "40101902",
+     "source": "MED",
+     "year": "2025",
+     "cited_by_count": 1,
+     "url": "https://europepmc.org/article/MED/40101902"
+    },
+    {
+     "title": "[Effectiveness analysis of metatarsal mortise and tenon shortening osteotomy in treatment of macrodactyly in children].",
+     "doi": "10.7507/1002-1892.202112066",
+     "pmid": "35426277",
+     "source": "MED",
+     "year": "2022",
+     "cited_by_count": 0,
+     "url": "https://europepmc.org/article/MED/35426277"
+    }
+   ]
+  },
+  {
+   "topic": "榫卯",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  }
+ ],
+ "errors": [
+  {
+   "topic": "榫卯",
+   "source": "wikipedia",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "topic": "榫卯",
+   "source": "wikipedia_zh",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
+ "dedup": {
+  "removed_history": 144,
+  "removed_within_batch": 0,
+  "history_pool_size": 243,
+  "rule": "DOI优先/否则归一化标题; 不可判保留; 去掉的留审计不静默丢",
+  "samples": [
+   {
+    "title": "AI Agent-Driven Framework for Automated Product Knowledge Graph Construction in ",
+    "source": "arxiv",
+    "why": "history",
+    "fp": "title:aiagentdrivenframeworkforautomatedproductknowledgegrap"
+   },
+   {
+    "title": "A Multi-Agent System for Semantic Mapping of Relational Data to Knowledge Graphs",
+    "source": "arxiv",
+    "why": "history",
+    "fp": "title:amultiagentsystemforsemanticmappingofrelationaldatatok"
+   },
+   {
+    "title": "Tax Knowledge Graph for a Smarter and More Personalized TurboTax",
+    "source": "arxiv",
+    "why": "history",
+    "fp": "title:taxknowledgegraphforasmarterandmorepersonalizedturbota"
+   },
+   {
+    "title": "Knowledge Graphs",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.1145/3447772"
+   },
+   {
+    "title": "Knowledge Graphs",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.2200/s01125ed1v01y202109dsk022"
+   },
+   {
+    "title": "Knowledge Graphs: Opportunities and Challenges",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.1007/s10462-023-10465-9"
+   },
+   {
+    "title": "Some Meta-Graph Structures: Mixed Graph, DiHyperGraph, Knowledge Graph, Intersec",
+    "source": "crossref",
+    "why": "history",
+    "fp": "doi:10.26434/chemrxiv-2025-9pxz7"
+   },
+   {
+    "title": "VKG2AG : Generating Automated Knowledge-Enriched Attack Graph (AG) from Vulnerab",
+    "source": "crossref",
+    "why": "history",
+    "fp": "doi:10.5220/0013526700003979"
+   },
+   {
+    "title": "XR4DRAMA Knowledge Graph: A Knowledge Graph for Media Planning",
+    "source": "crossref",
+    "why": "history",
+    "fp": "doi:10.5220/0011621600003393"
+   },
+   {
+    "title": "Decoding cross-cultural textbook networks: structural patterns, formation mechan",
+    "source": "doaj",
+    "why": "history",
+    "fp": "doi:10.1140/epjds/s13688-026-00664-z"
+   }
+  ]
+ }
+}
