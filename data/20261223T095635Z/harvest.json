@@ -1,0 +1,495 @@
+{
+ "stamp": "20261223T095635Z",
+ "topics": [
+  "knowledge graph",
+  "symbolic reasoning",
+  "cognitive architecture",
+  "emergent intelligence",
+  "analogical reasoning",
+  "引力波",
+  "知识图谱",
+  "榫卯"
+ ],
+ "sources": [
+  "arxiv",
+  "openalex",
+  "crossref",
+  "europepmc",
+  "doaj",
+  "wikipedia",
+  "wikipedia_zh",
+  "gnews"
+ ],
+ "results": [
+  {
+   "topic": "knowledge graph",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "europepmc",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "gnews",
+   "n": 1,
+   "items": [
+    {
+     "title": "Knowledge Graph Model Improves Learning Predictions Across Three Benchmarks - Bioengineer.org",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMW44dTNQX0JUazBvdC1aWjE5d0s1R3F1ZEpQYkhVQXotNmtIT2Z5ZkJFbjhmWWNkV3o0TTdlY2xrTWFOX2s3aVRZYTU4WUJkX0dYZW9ibVNiWmRCMjBHN0hVbXg1d0NiS2JJUHZSdlJ6SElmZ0N3aFBHaFhnTTlEd2hzZFl2UnIxNGozcFh0UWljdWl4ME5yVm40eTNiUHRCTFE?oc=5",
+     "date": "Tue, 22 Dec 2026",
+     "source": "Bioengineer.org"
+    }
+   ]
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "europepmc",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "europepmc",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "europepmc",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "gnews",
+   "n": 1,
+   "items": [
+    {
+     "title": "DICE - darpa.mil",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOU01OXk4bzA0WjJxYXRiTUlPb2QyZjRaTXRGblJzQ0hSV0JBeWozdWV2Si1LeHlhNF8xNGFpM0FzRGNZWE9zNm9DTkdUQTY3d3ZWdm9TZEU4QTYzeFN5Mmw5Z01TWXU4TWNmRmM3WkFaZ2tYaHRDb01XWTVQMGt5ZUZTRXlrTmdTRTc5b3I2c21VYmhxLUNhdERlMWh6LUVaSVN5NVZDQ0NHUQ?oc=5",
+     "date": "Sun, 26 Apr 2026",
+     "source": "darpa.mil"
+    }
+   ]
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "europepmc",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "europepmc",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "wikipedia",
+   "n": 1,
+   "items": [
+    {
+     "title": "2020 in spaceflight",
+     "snippet": "from the original on 1 December 2022. Retrieved 11 December 2020. &quot;长征十一号 • 引力波暴高能电磁对应体全天监测器双星 • 中科院空间科学战略先导科技专项（二期）首发星 • Long March-11 • Gravitational wave"
+    }
+   ]
+  },
+  {
+   "topic": "引力波",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "europepmc",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "europepmc",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  }
+ ],
+ "errors": [
+  {
+   "topic": "symbolic reasoning",
+   "source": "openalex",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "openalex",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "openalex",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ],
+ "dedup": {
+  "removed_history": 170,
+  "removed_within_batch": 0,
+  "history_pool_size": 288,
+  "rule": "DOI优先/否则归一化标题; 不可判保留; 去掉的留审计不静默丢",
+  "samples": [
+   {
+    "title": "AI Agent-Driven Framework for Automated Product Knowledge Graph Construction in ",
+    "source": "arxiv",
+    "why": "history",
+    "fp": "title:aiagentdrivenframeworkforautomatedproductknowledgegrap"
+   },
+   {
+    "title": "A Multi-Agent System for Semantic Mapping of Relational Data to Knowledge Graphs",
+    "source": "arxiv",
+    "why": "history",
+    "fp": "title:amultiagentsystemforsemanticmappingofrelationaldatatok"
+   },
+   {
+    "title": "Tax Knowledge Graph for a Smarter and More Personalized TurboTax",
+    "source": "arxiv",
+    "why": "history",
+    "fp": "title:taxknowledgegraphforasmarterandmorepersonalizedturbota"
+   },
+   {
+    "title": "Knowledge Graphs",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.1145/3447772"
+   },
+   {
+    "title": "Knowledge Graphs",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.2200/s01125ed1v01y202109dsk022"
+   },
+   {
+    "title": "Knowledge Graphs: Opportunities and Challenges",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.1007/s10462-023-10465-9"
+   },
+   {
+    "title": "Some Meta-Graph Structures: Mixed Graph, DiHyperGraph, Knowledge Graph, Intersec",
+    "source": "crossref",
+    "why": "history",
+    "fp": "doi:10.26434/chemrxiv-2025-9pxz7"
+   },
+   {
+    "title": "XR4DRAMA Knowledge Graph: A Knowledge Graph for Media Planning",
+    "source": "crossref",
+    "why": "history",
+    "fp": "doi:10.5220/0011621600003393"
+   },
+   {
+    "title": "VKG2AG : Generating Automated Knowledge-Enriched Attack Graph (AG) from Vulnerab",
+    "source": "crossref",
+    "why": "history",
+    "fp": "doi:10.5220/0013526700003979"
+   },
+   {
+    "title": "The IGVF Catalog Knowledge Graph",
+    "source": "europepmc",
+    "why": "history",
+    "fp": "doi:10.64898/2026.11.20.768224"
+   }
+  ]
+ }
+}
