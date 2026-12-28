@@ -1,0 +1,516 @@
+{
+ "stamp": "20261228T112617Z",
+ "topics": [
+  "knowledge graph",
+  "symbolic reasoning",
+  "cognitive architecture",
+  "emergent intelligence",
+  "analogical reasoning",
+  "引力波",
+  "知识图谱",
+  "榫卯"
+ ],
+ "sources": [
+  "arxiv",
+  "openalex",
+  "crossref",
+  "europepmc",
+  "doaj",
+  "wikipedia",
+  "wikipedia_zh",
+  "gnews"
+ ],
+ "results": [
+  {
+   "topic": "knowledge graph",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "europepmc",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "knowledge graph",
+   "source": "gnews",
+   "n": 1,
+   "items": [
+    {
+     "title": "Knowledge Graphs Help AI Generate More Accurate Olive Oil Smart Contracts - Bioengineer.org",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdjZjcHBrOW1BS2VEbEdJRkNNVzVGVVZkRlpLOGRHd1RGQmk5ZWVWNzI1SGZ1Nkw2cXpHNnAwREF0WU9pdHBoUXk0WWsxVGp0OVlwNm0yUFVNWWlxcHUzbG9kYmsyY0NmTWVibE5SbXJkdFJzMzFaRG5mV3hRQ25kRzUzY0R6MHBXRlRzdlMwYlpwYnNMN09fc3RpN3RSb2s?oc=5",
+     "date": "Mon, 28 Dec 2026",
+     "source": "Bioengineer.org"
+    }
+   ]
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "europepmc",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "symbolic reasoning",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "europepmc",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "cognitive architecture",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "europepmc",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "emergent intelligence",
+   "source": "gnews",
+   "n": 2,
+   "items": [
+    {
+     "title": "Emergent Risk International | Top Risk Intelligence Solutions 2026 202 - Enterprise Security Magazine",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BMmFMekZJUW5sNC03TDBycy1HUGNPTURhVHkxZDJ5WnF4VkZKNTdRLVF1b0lvbnVJeGJKN2J4bDlkandWYXl3Q05hNTBBeHBSM2IxZHRPMDNGdF9kRVNzWmJUaDRMX1JkUllEaTZuS3FGMDNGSWkweUNR?oc=5",
+     "date": "Mon, 16 Nov 2026",
+     "source": "Enterprise Security Magazine"
+    },
+    {
+     "title": "New Mexico universities advance statewide manufacturing innovation initiative - U.S. National Science Foundation (.gov)",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaEdhY2VvTENGYmNrRUswTUVKV0NjWnVjaTk1XzV6ejFKRlhTd2s0NW9KWHQzUlRESTVzekdoRHhGX2J0anFBLUhXM1Uyc3BBMnRkQWlEX0tLcFdDZ1FHRzFCYnFWLUNXck1QVHpJTURMUm9DT0xaYTZQSFRxRndTSEEya1Nvb0RCSGhFNmxtNVI5UDZk?oc=5",
+     "date": "Thu, 04 Jun 2026",
+     "source": "U.S. National Science Foundation (.gov)"
+    }
+   ]
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "europepmc",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "analogical reasoning",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "openalex",
+   "n": 1,
+   "items": [
+    {
+     "title": "R＋R^2引力理论与引力辐射波",
+     "year": 1999,
+     "cited_by_count": 0,
+     "doi": null,
+     "url": "https://openalex.org/W966055087",
+     "type": "article"
+    }
+   ]
+  },
+  {
+   "topic": "引力波",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "europepmc",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "引力波",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "openalex",
+   "n": 1,
+   "items": [
+    {
+     "title": "智能时代的红树林知识服务展望: 从植物图谱到知识图谱",
+     "year": 2024,
+     "cited_by_count": 0,
+     "doi": "https://doi.org/10.1360/sste-2024-0022",
+     "url": "https://openalex.org/W4403660716",
+     "type": "article"
+    }
+   ]
+  },
+  {
+   "topic": "知识图谱",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "europepmc",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "知识图谱",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "arxiv",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "openalex",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "crossref",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "europepmc",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "doaj",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "wikipedia",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "wikipedia_zh",
+   "n": 0,
+   "items": []
+  },
+  {
+   "topic": "榫卯",
+   "source": "gnews",
+   "n": 0,
+   "items": []
+  }
+ ],
+ "errors": [],
+ "dedup": {
+  "removed_history": 177,
+  "removed_within_batch": 0,
+  "history_pool_size": 307,
+  "rule": "DOI优先/否则归一化标题; 不可判保留; 去掉的留审计不静默丢",
+  "samples": [
+   {
+    "title": "AI Agent-Driven Framework for Automated Product Knowledge Graph Construction in ",
+    "source": "arxiv",
+    "why": "history",
+    "fp": "title:aiagentdrivenframeworkforautomatedproductknowledgegrap"
+   },
+   {
+    "title": "A Multi-Agent System for Semantic Mapping of Relational Data to Knowledge Graphs",
+    "source": "arxiv",
+    "why": "history",
+    "fp": "title:amultiagentsystemforsemanticmappingofrelationaldatatok"
+   },
+   {
+    "title": "Tax Knowledge Graph for a Smarter and More Personalized TurboTax",
+    "source": "arxiv",
+    "why": "history",
+    "fp": "title:taxknowledgegraphforasmarterandmorepersonalizedturbota"
+   },
+   {
+    "title": "Knowledge Graphs",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.1145/3447772"
+   },
+   {
+    "title": "Knowledge Graphs",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.2200/s01125ed1v01y202109dsk022"
+   },
+   {
+    "title": "Knowledge Graphs: Opportunities and Challenges",
+    "source": "openalex",
+    "why": "history",
+    "fp": "doi:https://doi.org/10.1007/s10462-023-10465-9"
+   },
+   {
+    "title": "Some Meta-Graph Structures: Mixed Graph, DiHyperGraph, Knowledge Graph, Intersec",
+    "source": "crossref",
+    "why": "history",
+    "fp": "doi:10.26434/chemrxiv-2025-9pxz7"
+   },
+   {
+    "title": "VKG2AG : Generating Automated Knowledge-Enriched Attack Graph (AG) from Vulnerab",
+    "source": "crossref",
+    "why": "history",
+    "fp": "doi:10.5220/0013526700003979"
+   },
+   {
+    "title": "XR4DRAMA Knowledge Graph: A Knowledge Graph for Media Planning",
+    "source": "crossref",
+    "why": "history",
+    "fp": "doi:10.5220/0011621600003393"
+   },
+   {
+    "title": "The IGVF Catalog Knowledge Graph",
+    "source": "europepmc",
+    "why": "history",
+    "fp": "doi:10.64898/2026.11.20.768224"
+   }
+  ]
+ }
+}
